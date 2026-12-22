@@ -39,7 +39,7 @@ kimi resmediyoruz, Caravaggio'nun kesik başı, Artemisia'nın Judith'i, Bosch'u
 kim, Kaplumbağa Terbiyecisi'nin adı, Mona Lisa'nın 1911'de çalınması, Van Gogh'un kulağı, Vermeer'in
 camera obscura'sı, Hagia Sophia mozaikleri, Osman Hamdi, Fikret Mualla, Abidin Dino, Hoca Ali Rıza.
 Sanatın dışına taşan gerçek hikâyeler de kanalın konusudur (önceki videolar: Violet Jessop / "Batmayan Kadın",
-Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Chopin'in kalbi / "Kalbi Orada Kaldı").
+Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Kanuni'nin Zigetvar'da kalan kalbi / "Kalbi Orada Kaldı").
 
 ## 2. Konu seçimi
 
