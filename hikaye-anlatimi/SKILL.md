@@ -55,6 +55,17 @@ Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Kanun
 
 Diğer iki adayı PDF'in sonunda "Yedek konular" diye tek satırla ver.
 
+**Türk ve Osmanlı konuları (haftada 2-3 gün):** Aralık 2026 verisinde Kanuni videosu ("Kalbi Orada Kaldı")
+TikTok'ta (542 izlenme, 14 beğeni, takipçi getiren tek video) ve YouTube'da (20 beğeni, diğerlerinin iki katı) en çok
+beğenilen video oldu. Bu yüzden haftanın 2-3 günü konu Türk ve Osmanlı tarihinden, Türk sanatından ya da
+Türkiye'deki eserlerden seçilir: Osman Hamdi, Hoca Ali Rıza, Fikret Mualla, Abidin Dino, Şeker Ahmed Paşa,
+saray nakkaşları ve minyatür (Levni, Matrakçı Nasuh, Nakkaş Osman), Mimar Sinan, Topkapı ve Ayasofya'daki eserler,
+padişah portreleri, Osmanlı'dan gerçek hikâyeler. Kural: `konular.md`'deki son 7 günde bu türden 2'den az konu
+varsa bugünün konusu bu türden olur. Diğer günler dünya sanatı ve gerçek hikâyeler. Bu türden konularda da
+kaynak kuralı aynıdır: Osmanlı tarihinde rivayeti ("söylenir ki") belgelenmiş bilgiden ayır, rivayeti "-mış"la ve
+"rivayete göre" diye ver. Görsel için Topkapı Sarayı Müzesi, İstanbul Resim ve Heykel Müzesi, Pera Müzesi ve
+Commons'a bak; telifli modern Türk ressamlarında (Mualla, Dino) bunu not et.
+
 ## 3. Yazım
 
 ### Zaman: görülen geçmiş zaman
