@@ -55,16 +55,33 @@ Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Kanun
 
 Diğer iki adayı PDF'in sonunda "Yedek konular" diye tek satırla ver.
 
-**Türk ve Osmanlı konuları (haftada 2-3 gün):** Aralık 2026 verisinde Kanuni videosu ("Kalbi Orada Kaldı")
-TikTok'ta (542 izlenme, 14 beğeni, takipçi getiren tek video) ve YouTube'da (20 beğeni, diğerlerinin iki katı) en çok
-beğenilen video oldu. Bu yüzden haftanın 2-3 günü konu Türk ve Osmanlı tarihinden, Türk sanatından ya da
-Türkiye'deki eserlerden seçilir: Osman Hamdi, Hoca Ali Rıza, Fikret Mualla, Abidin Dino, Şeker Ahmed Paşa,
-saray nakkaşları ve minyatür (Levni, Matrakçı Nasuh, Nakkaş Osman), Mimar Sinan, Topkapı ve Ayasofya'daki eserler,
-padişah portreleri, Osmanlı'dan gerçek hikâyeler. Kural: `konular.md`'deki son 7 günde bu türden 2'den az konu
-varsa bugünün konusu bu türden olur. Diğer günler dünya sanatı ve gerçek hikâyeler. Bu türden konularda da
-kaynak kuralı aynıdır: Osmanlı tarihinde rivayeti ("söylenir ki") belgelenmiş bilgiden ayır, rivayeti "-mış"la ve
-"rivayete göre" diye ver. Görsel için Topkapı Sarayı Müzesi, İstanbul Resim ve Heykel Müzesi, Pera Müzesi ve
-Commons'a bak; telifli modern Türk ressamlarında (Mualla, Dino) bunu not et.
+**Konu karışımı.** Aralık 2026 verisinde Kanuni videosu ("Kalbi Orada Kaldı") TikTok'ta (542 izlenme, 14 beğeni,
+takipçi getiren tek video) ve YouTube'da (20 beğeni, diğerlerinin iki katı) en çok beğenilen video oldu. İzleyici
+kendi tarihine ve herkesin bildiği büyük olaylara daha çok bağlanıyor. Konular üç türden seçilir:
+
+1. **[TR] Türkiye'nin hikâyesi (haftada 2-3 gün):** Osmanlı ve Cumhuriyet tarihi, Atatürk, Kurtuluş Savaşı,
+   Türk sanatı ve sanatçıları, Türkiye'deki eserler ve yerler. Örnekler: Atatürk'ün hayatından belgeli anlar (Samsun'a
+   çıkış, Nutuk, Harf Devrimi'nde kara tahta başında, Dolmabahçe'deki son günleri), Çanakkale, Mimar Sinan,
+   Osman Hamdi, Hoca Ali Rıza, Şeker Ahmed Paşa, Levni, Matrakçı Nasuh, Topkapı ve Ayasofya, Osmanlı'dan gerçek
+   hikâyeler, Fikret Mualla, Abidin Dino.
+2. **[DÜNYA] Dünyaya damga vuran olaylar ve insanlar:** herkesin adını bildiği ama bilinmeyen tarafı olan büyük
+   olaylar: Titanic, Ay'a iniş, Berlin Duvarı, Çernobil, Pompeii, Hiroşima, Kristof Kolomb, Napolyon, Tutankamon'un
+   mezarı, büyük keşifler ve icatlar, hayatta kalma hikâyeleri (Petrov, Juliane Koepcke, Violet Jessop çizgisi).
+3. **[SANAT] Dünya sanatı:** tek eser, tek soru (Van Gogh'un kulağı, Medusa'nın Salı çizgisi).
+
+Kural: `konular.md`'deki son 7 günde [TR] konusu 2'den azsa bugünün konusu [TR] olur. Aynı tür üç gün üst üste
+gelmez. Her yeni satırın sonuna türünü yaz ([TR], [DÜNYA] ya da [SANAT]).
+
+Kaynak kuralı her türde aynıdır. Ek olarak:
+- **Rivayet ile belge ayrı tutulur:** Osmanlı ve eski tarihte rivayeti ("söylenir ki") belgelenmiş bilgiden ayır,
+  rivayeti "-mış"la ve "rivayete göre" diye ver.
+- **Atatürk konularında:** Atatürk'e atfedilen sözlerin çoğu internette uydurmadır. Bir sözü ancak Nutuk, Atatürk'ün
+  Söylev ve Demeçleri, Atatürk'ün Bütün Eserleri ya da güvenilir bir tarihçinin kaynak gösterdiği belgeyle
+  doğrulanırsa kullan; tarihini ve yerini de belirt. Tarihleri ve olay sırasını en az iki akademik ya da resmî
+  kaynakla (Atatürk Araştırma Merkezi, TBMM, Anıtkabir, üniversite yayınları) doğrula. Dil saygılı ve olgusal olur;
+  tartışmalı yorum ve siyasi taraf tutma yoktur. (Türkiye'de 5816 sayılı Kanun Atatürk'ün hatırasını korur.)
+- **Görsel:** Topkapı Sarayı Müzesi, İstanbul Resim ve Heykel Müzesi, Pera Müzesi, Anadolu Ajansı ve TBMM
+  arşivleri, Commons. Telifli modern Türk ressamlarında (Mualla, Dino) ve 20. yüzyıl fotoğraflarında hakları not et.
 
 ## 3. Yazım
 
