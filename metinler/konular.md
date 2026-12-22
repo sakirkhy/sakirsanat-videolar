@@ -1,0 +1,9 @@
+# Yazılan ve yapılan konular
+
+Günlük metin görevi burayı okur, aynı konuyu tekrar yazmaz. Her yeni metin bir satır ekler.
+
+- (önceki video) · Kalbi Orada Kaldı · Chopin'in kalbi
+- (önceki video) · BEŞ FÜZE · Stanislav Petrov
+- (önceki video) · Gökten Düşen Kız · Juliane Koepcke
+- (önceki video) · BATMAYAN KADIN · Violet Jessop
+- 2026-12-22 · Medusa'nın Salı (Géricault) · Géricault neden kurtuluşu değil, geminin geçip gittiği anı çizdi?

@@ -1,0 +1,163 @@
+---
+name: hikaye-anlatimi
+description: Şakir Kahya'nın sanat tarihi ve hikâye anlatıcılığı kanalı için her gün gündemi tarayıp (sanat ve hikâye kanalları, sanat haberleri, müze ve müzayede haberleri, yıl dönümleri) izlenebilir bir konu seçer, görülen geçmiş zamanla doğal bir 1 dakikalık short metni (istenirse ~10 dakikalık uzun metin) yazar, her bilgiyi iki ayrı kontrolden geçirir ve PDF olarak teslim eder. "hikaye anlatımı", "günlük metin", "bugünün metni", "konu bul", "short metni yaz", "uzun video metni" denince kullan. Videoyu üretmek (ses, görsel, render) sakirsanat becerisinin işidir.
+---
+
+# hikaye-anlatimi
+
+Şakir'in kanalı: **"Hadi bir şeyler anlatalım!"** Sanat tarihi ve hikâye anlatıcılığı. Videoları kendi sesiyle
+kendisi okur. Bu becerinin işi ona her gün **okumaya hazır, doğruluğu iki kez kontrol edilmiş** bir metin
+vermektir. Kullanıcıyla her zaman Türkçe konuş. Soru sorma: belirsiz yerde en mantıklı kararı ver, sonunda
+tek cümleyle söyle.
+
+Varsayılan iş: **her gün 1 dakikalık short metni** (110-150 kelime). Uzun metin (~10 dk, 1200-1500 kelime)
+yalnızca Şakir isterse yazılır, aynı kurallarla.
+
+## 1. Gündem taraması (her gün)
+
+Aramaları aynı turda, paralel gönder (WebSearch `standard`; sonuç zayıfsa `extended`). Son 7 günü hedefle,
+sorgulara güncel ayı ve yılı yaz.
+
+**Sanat haberleri:** The Art Newspaper, Artnet News, ARTnews, Hyperallergic, Smithsonian Magazine,
+BBC Culture, The Guardian (Art and design), Artsy, Apollo Magazine. Türkçe: Sanatatak, Arkitera, Milliyet Sanat,
+Sanat Dünyamız, Bianet kültür-sanat, AA kültür-sanat.
+
+**Ne aranır:** restorasyonda ortaya çıkan ayrıntı, röntgen veya teknik incelemeyle yapılan keşif, yeniden
+atfedilen ya da sahte çıkan eser, çalıntı eserin bulunması, rekor müzayede, iade edilen eser, yeni açılan
+büyük sergi, arkeolojik buluntu, mahkemelik eser, Türkiye'den bir eser ya da sanatçı haberi.
+
+**Kanallar (neyin izlendiğini görmek için):** Great Art Explained, Nerdwriter, Sanat Ekspertizi, Evrim Ağacı,
+Portal, Kurzgesagt, Oddity, Weird History, Fact Fiend, Sanat Tarihi / hikâye anlatan Türkçe kanallar.
+Son yüklemelerin konularını ve hangi başlık kalıplarının tuttuğunu not et. **Konuyu kopyalama:** başkası
+yeni yaptıysa ya başka bir açı bul ya da geç.
+
+**Takvim:** bugünün ve önümüzdeki 3 günün tarihinde doğan/ölen sanatçılar, bir eserin yapıldığı, çalındığı,
+bulunduğu gün. ("Bu hafta 200 yıl önce…" iyi bir kancadır.)
+
+**Hikâye havuzu (gündem zayıfsa):** tek bir eser + tek bir soru. Örnekler: Arnolfini'deki ayna, Nedimeler'de
+kimi resmediyoruz, Caravaggio'nun kesik başı, Artemisia'nın Judith'i, Bosch'un kapakları, Çığlık'ta çığlık atan
+kim, Kaplumbağa Terbiyecisi'nin adı, Mona Lisa'nın 1911'de çalınması, Van Gogh'un kulağı, Vermeer'in
+camera obscura'sı, Hagia Sophia mozaikleri, Osman Hamdi, Fikret Mualla, Abidin Dino, Hoca Ali Rıza.
+Sanatın dışına taşan gerçek hikâyeler de kanalın konusudur (önceki videolar: Violet Jessop / "Batmayan Kadın",
+Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Chopin'in kalbi / "Kalbi Orada Kaldı").
+
+## 2. Konu seçimi
+
+Önce `metinler/konular.md`'yi oku (depo: `sakirkhy/sakirsanat-videolar`). Orada geçen konuyu tekrar yazma.
+
+3 aday çıkar, her birine 1-5 puan ver ve en yükseği seç:
+- **Soru:** Konu tek bir soruya iniyor mu? ("Géricault neden kurtuluşu çizmedi?") Soru yoksa video yoktur.
+- **Şaşırtıcı somut gerçek:** İzleyicinin "ne?" diyeceği tek bir ayrıntı var mı?
+- **Görsel:** Eser kamu malı mı, yüksek çözünürlüklü görseli var mı (Commons, müze açık erişim)? 20. yüzyıl
+  sonrası telifli eserlerde bunu not et.
+- **Güncellik:** Bu hafta haberi, yıl dönümü ya da kanallarda yükselen bir ilgi var mı? (Bonus, şart değil.)
+- **Kaynak:** En az iki güvenilir, birbirinden bağımsız kaynak bulunabiliyor mu? Bulunmuyorsa konuyu ele.
+
+Diğer iki adayı PDF'in sonunda "Yedek konular" diye tek satırla ver.
+
+## 3. Yazım
+
+### Zaman: görülen geçmiş zaman
+
+Anlatım **görülen geçmiş zamanla** (-dı, -di, -du, -dü, -tı, -ti, -tu, -tü) yazılır: "Saçını kazıttı.
+Atölyesine kapandı. Sekiz ay dışarı çıkmadı."
+- Anlatıcı kendisi görmemiş gibi "-mış" ile anlatma. "-mış" sadece **rivayet ya da söylenti** içindir ve bunu
+  açıkça belli eder: "Söylentiye göre son sözü buymuş."
+- Daha önceki bir olay için "-mıştı" kullanılabilir: "Gemi çoktan gözden kaybolmuştu."
+- Şimdiki zaman sadece **ekrandaki esere işaret ederken** kullanılır: "Şu lekeyi görüyor musunuz? O bir gemi."
+  "Bütün kollar o lekeye uzanıyor."
+
+### Yapı (short, 45-60 sn, 110-150 kelime)
+
+1. **Kanca (ilk cümle, 0-3 sn):** somut ve çarpıcı. İsim ve tarihle başlama. Kalıplar:
+   - Görüntüye işaret: "Şu lekeyi görüyor musunuz? O bir gemi."
+   - Kim + kayıp + beklenmedik eylem: "Bu ressam bütün sesleri kaybettikten sonra evinin duvarlarına
+     kabuslarını çizdi."
+   - Gündelik ayrıntı + ürkütücü gerçek: "Bu tabloya her sabah kahvaltı ederken baktı."
+   - Yanlış bilinen: "Bu tablonun adını ressam koymadı."
+2. **Bağlam (3-15 sn):** kim, ne zaman, nerede. Yalnızca gereken kadar. İsim burada, çoğu zaman zirvesindeyken verilir.
+3. **Tırmanış (15-35 sn):** işler kötüleşti ya da tuhaflaştı. Her cümle bir öncekinden daha somut.
+4. **Dönüm (tek an):** 2-4 kelimelik cümle. "Tuvale değil." "Ama kurtuluşu çizmedi."
+5. **Ödül (35-50 sn):** kancadaki soru kapanır. Cevap tek bir somut ayrıntıdadır.
+6. **Kapanış (son cümle):** açılıştaki kelimeye ya da görüntüye döner (döngü). "Tam videoyu izleyin",
+   ahlak dersi, "günümüzde bile hâlâ…" yok.
+
+Her cümleden sonra köşeli parantezle görsel notu yaz: `[Satürn'ün yüzü, yakın]`, `[rakam kartı: 15]`,
+`[turuncu kart: "Tuvale değil."]`. Bir shortta en fazla 2 rakam kartı, 1 turuncu kart.
+
+### Uzun video (istenirse, ~10 dk, 1200-1500 kelime)
+
+Soğuk açılış (bir anın içine koy) → videonun tek sorusu → kısa başlıklı 4-6 bölüm (her biri kendi küçük
+sorusuyla açılır, bir ayrıntıyla kapanır) → esere dönüş, ayrıntı ayrıntı okuma → Şakir'in kendi yorumu için
+bir boşluk (`[ŞAKİR'İN YORUMU]`) → açılış sahnesine dönen kapanış ve izleyiciye içten bir soru.
+Uzun metin bir Docs belgesi olarak verilir (o oturumda yoksa PDF).
+
+### Doğal dil
+
+Metin sesli okunacak. Her cümleyi içinden okuyup dene: bir nefeste söylenemiyorsa böl.
+- **Ritim:** kısa, kısa, uzun. "Gemi karaya oturdu. Filikalar doldu. Geri kalanlar, tahtadan çatılmış bir sala bindi."
+- **Somut özne, somut fiil:** "çok acı çekti" değil, "sekiz ay atölyeden çıkmadı, saçını kazıttı".
+- **Gerçek ayrıntı:** yer adı, gün, eşya, oda, sayı.
+- **Günlük kelime:** "akabinde, binaenaleyh, mezkûr" yok. "Sonra, bu yüzden, o" var.
+- **Tartışmalıyı tartışmalı söyle:** "çoğu uzmana göre", "tam bilmiyoruz".
+
+Yasak: "Hiç düşündünüz mü", "Peki ama neden?", "Gelin birlikte", "Bu videoda", "büyüleyici", "eşsiz",
+"inanılmaz", "şok edici", "akıllara durgunluk veren", "tarihin tozlu sayfaları", "tarihin derinliklerinde",
+"derin izler bıraktı", "sırlarla dolu", "adeta" (en fazla bir benzetme), anlamsız üçlü saymalar,
+"sadece X değil aynı zamanda Y" kalıbı, her paragrafı soruyla bitirmek, birden fazla "gizemli".
+
+### Örnek (onaylanmış metin, Medusa'nın Salı)
+
+> Şu ufuktaki minicik lekeyi görüyor musunuz? O bir gemi. Bu tablodaki herkes, o geminin kendilerini görmesi
+> için yalvarıyordu. 1816'da Fransız fırkateyni Medusa, Afrika açıklarında karaya oturdu. Vali ve subaylar
+> filikalara bindi. Geri kalan yaklaşık yüz elli kişi, tahtalardan çatılmış bir sala dolduruldu. Filikalar salı
+> bir süre çekti, sonra halatı kestiler. On üç gün sürdü. Açlık, isyan, güneş. Sonunda salda sadece on beş kişi
+> kaldı. Genç ressam Théodore Géricault bu hikâyeyi resmetmeye karar verdiğinde saçını kazıttı ve sekiz ay
+> atölyesinden çıkmadı. Hayatta kalan iki adamla saatlerce konuştu. Saldan sağ çıkan marangoza küçük bir maket
+> yaptırdı. Ölüleri doğru çizebilmek için hastane morgundan kesik kollar, bacaklar getirtti. Ama kurtuluşu
+> çizmedi. Argus gemisinin ufukta ilk göründüğü anı çizdi. O gemi onları görmedi ve geçip gitti. İki saat sonra
+> geri döndü. Tablodaki bütün kollar o lekeye uzanıyor. Çünkü umut, bu tuvaldeki en küçük şeydi.
+
+## 4. Doğruluk: iki ayrı kontrol (her gün, zorunlu)
+
+Metinde geçen **her** bilgiyi (tarih, sayı, isim, yer, kim ne yaptı, eserin adı ve yeri) tek tek listele.
+
+**Kontrol 1 (yazarken):** Her bilgi için kaynak sayfayı gerçekten aç (web-fetch ajanına birden çok URL ver,
+kesin rakam, tarih, isim ve kısa alıntı iste). Öncelik sırası: müze sayfası ve katalog → akademik yayın,
+Smarthistory, Britannica → büyük gazete → Wikipedia (tek başına yetmez). **Rakam, tarih ve isim için en az iki
+bağımsız kaynak.** Kaynaklar çelişiyorsa ya daha güvenilirine git ya da metni yumuşat ("yaklaşık 150").
+Doğrulanamayan bilgiyi metinden çıkar.
+
+**Kontrol 2 (bağımsız):** Metin bittikten sonra **ayrı bir ajan** başlat (general-purpose). Ona sadece son metni
+ve bilgi listesini ver; senin kaynaklarını ve sonuçlarını **verme**. Her bilgiyi kendi bulduğu kaynaklarla
+"doğru / yanlış / tartışmalı / doğrulanamadı" diye işaretlesin, her biri için URL versin. Ayrıca şu soruları
+yanıtlasın: zaman kayması var mı (A, B'den önce mi oldu?), bir sanat tarihçisi bir künyeye itiraz eder mi,
+tartışmalı bir yorum kesin bilgi gibi sunulmuş mu?
+
+İki kontrol uyuşmazsa üçüncü bir kaynağa bak ve metni düzelt. Düzelttiğin cümle için kontrolü tekrarla.
+PDF'teki kontrol tablosunda her bilginin iki kontrolde ne çıktığı ve kaynakları görünsün.
+
+Sonra yasak kelime listesini ve görülen geçmiş zaman kuralını son kez tara.
+
+## 5. Teslim
+
+**PDF** (Playwright ile HTML'den, A4, gövde 11 pt, Türkçe karakterler düzgün). Bölümler:
+1. Konu ve videonun sorusu, neden bugün (gündem bağı).
+2. **Okunacak metin** (görsel notlarıyla), kelime sayısı ve tahmini süre.
+3. Başlık önerileri (2-3; kalıplar: iki kelimelik büyük harf metafor "SAĞIRIN EVİ", ya da "Medusa'nın Salı:
+   Görmeden Geçen Gemi"), açıklama (1-2 cümle + künye), 3 hashtag (`#tarih #sanat #<sanatçı>`), müzik ruhu
+   (`huzunlu`, `gizem`, `gerilim`, `umut`, `masal`).
+4. Görsel listesi: her sahne için önerilen gerçek eser ya da belge, nerede bulunduğu (Commons / müze bağlantısı),
+   telif notu.
+5. Doğruluk tablosu: bilgi · Kontrol 1 · Kontrol 2 · kaynaklar.
+6. Yedek konular (2 satır).
+7. Kaynaklar (bağlantılı liste).
+
+Dosya adı: `YYYY-AA-GG Konu.pdf` (yalnızca harf, rakam, boşluk, `. _ -`).
+
+**Kayıt:** Metni `metinler/YYYY-AA-GG-konu.md` olarak depoya yaz, `metinler/konular.md`'ye
+`- YYYY-AA-GG · Konu · videonun sorusu` satırını ekle (gh api contents ile ya da git push). Böylece ertesi gün
+aynı konu tekrar gelmez.
+
+Video üretimine (ses, görsel, render, paylaşım) bu beceri karışmaz; o iş `sakirsanat` becerisinindir ve
+paylaşım her zaman Şakir'in onayıyla olur.
