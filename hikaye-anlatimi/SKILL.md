@@ -179,7 +179,10 @@ Sonra yasak kelime listesini ve görülen geçmiş zaman kuralını son kez tara
    telif notu.
 5. Doğruluk tablosu: bilgi · Kontrol 1 · Kontrol 2 · kaynaklar.
 6. Yedek konular (2 satır).
-7. Kaynaklar (bağlantılı liste).
+7. **Bugünün önerisi:** kanalı büyütmek için tek, somut, bugün uygulanabilir bir öneri (kanca, başlık, kapak,
+   yayın saati, açıklama, yorum sorusu, seri fikri, platforma özel bir ayar). Gerekçesini bir cümleyle ver; mümkünse
+   gündemden ya da kanal verisinden. Önceki günlerin önerisini tekrar etme (`metinler/oneriler.md`'ye bak ve ekle).
+8. Kaynaklar (bağlantılı liste).
 
 Dosya adı: `YYYY-AA-GG Konu.pdf` (yalnızca harf, rakam, boşluk, `. _ -`).
 
