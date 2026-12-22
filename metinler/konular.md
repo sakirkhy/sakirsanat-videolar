@@ -7,5 +7,6 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (haftada 2-3), [DÜNYA] büyü
 - (önceki video) · BEŞ FÜZE · Stanislav Petrov [DÜNYA]
 - (önceki video) · Gökten Düşen Kız · Juliane Koepcke [DÜNYA]
 - (önceki video) · BATMAYAN KADIN · Violet Jessop [DÜNYA]
+- (önceki video) · MONA LISA NASIL ÜNLÜ OLDU? · 1911 Louvre hırsızlığı [SANAT]
 - 2026-12-22 · Medusa'nın Salı (Géricault) · Géricault neden kurtuluşu değil, geminin geçip gittiği anı çizdi? [SANAT]
 - 2026-12-22 · Van Gogh'un kulağı (Gabrielle) · Van Gogh kulağını kime verdi? [SANAT]
