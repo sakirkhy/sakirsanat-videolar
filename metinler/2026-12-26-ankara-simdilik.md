@@ -1,8 +1,8 @@
 # Şimdilik: Ankara'ya Karda Dokuz Gün
 
-- Yayın: 2026-12-26, 11:00 · Tür: [TR] · Sürüm 2 (25 Aralık'ta kısaltıldı; kanca ve kapanış değişti)
+- Yayın: 2026-12-26, 11:00 · Tür: [TR] · Sürüm 3 (25 Aralık: sürüm 2 kısaltıldı; sürüm 3'te özneler netleştirildi, Şakir'in uyarısıyla)
 - Soru: 27 Aralık 1919'da yazılan "şimdilik" kelimesinin arkasında ne vardı?
-- Kelime: 90 · ~35 sn · Müzik: umut
+- Kelime: 105 · ~40 sn · Müzik: umut
 - Başlık: Ankara'nın Kaderi Tek Kelimeydi: Şimdilik
 - Hashtag: #tarih #atatürk #ankara
 - Sabitlenecek ilk yorum (Şakir yazar): "Benimki: ... Sizinki?"
@@ -11,20 +11,23 @@
 
 [İLK KARE: Mustafa Kemal'in 1919 portresi, yüz yakın plan, aydınlık]
 Ankara'nın kaderi, bir telgraftaki tek kelimede saklıydı: Şimdilik. [2. saniyede telgraf/belge dokusu, turuncu kart: "Şimdilik."]
-18 Aralık 1919'da Mustafa Kemal ve arkadaşları Sivas'tan yola çıktı. [Heyet-i Temsiliye, Sivas 1919 fotoğrafı]
-Üç eski otomobilleri vardı. Kar yağıyordu. [dönem otomobili; kar]
-Birinin lastiği üç kez patladı, sonra kara saplandı. [lastik yakın → karda kalan otomobil]
-Yolculuk dokuz gün sürdü. [rakam kartı: 9 gün, arkada Sivas-Ankara rotası]
-Vardıkları yer, yaklaşık yirmi bin nüfuslu bir bozkır kasabasıydı. [eski Ankara panoraması, kale]
-Ama demiryoluyla hem cephelere hem İstanbul'a bağlıydı. [Ankara İstasyonu eski fotoğrafı]
-Vardıkları gün o telgrafı çektiler: Heyetin merkezi, şimdilik Ankara'ydı. [Ziraat Mektebi binası]
-Oysa yol arkadaşı Mazhar Müfit'in hatıratına göre karar çoktan verilmişti. Ankara daimî merkez olacaktı. Bunu gizli tuttular. [Mazhar Müfit Kansu portresi]
-13 Ekim 1923'te Ankara başkent oldu. [1920'ler Ankara, Meclis binası]
+18 Aralık 1919'da Mustafa Kemal ve arkadaşları, üç eski otomobille Sivas'tan yola çıktı. [Heyet-i Temsiliye, Sivas 1919 fotoğrafı]
+Kar yağıyordu. [dönem otomobili; kar]
+Yol arkadaşı Mazhar Müfit Bey'in arabasının lastiği üç kez patladı, araba sonunda kara saplandı. [Mazhar Müfit Kansu portresi → lastik yakın → karda kalan otomobil]
+Heyet dokuz gün sonra Ankara'ya vardı. [rakam kartı: 9 gün, arkada Sivas-Ankara rotası]
+Ankara o zaman yaklaşık yirmi bin nüfuslu bir bozkır kasabasıydı. [eski Ankara panoraması, kale]
+Ama bu kasaba, demiryoluyla hem cephelere hem İstanbul'a bağlıydı. [Ankara İstasyonu eski fotoğrafı]
+Heyet vardığı gün bir telgraf çekti ve merkezinin şimdilik Ankara olduğunu bildirdi. [Ziraat Mektebi binası]
+Oysa Mazhar Müfit Bey'in hatıratına göre heyet kararı çoktan vermişti. [Mazhar Müfit Kansu portresi]
+Ankara kalıcı merkez olacaktı, ama heyet bunu gizli tuttu. [Ziraat Mektebi, uzaktan]
+13 Ekim 1923'te Meclis Ankara'yı başkent ilan etti. [1920'ler Ankara, Meclis binası]
 Siz Ankara'yı tek kelimeyle nasıl anlatırdınız? [açılıştaki portre ya da bugünkü Ankara, aynı kadraj]
 
 ## Düz metin
 
-Ankara'nın kaderi, bir telgraftaki tek kelimede saklıydı: Şimdilik. 18 Aralık 1919'da Mustafa Kemal ve arkadaşları Sivas'tan yola çıktı. Üç eski otomobilleri vardı. Kar yağıyordu. Birinin lastiği üç kez patladı, sonra kara saplandı. Yolculuk dokuz gün sürdü. Vardıkları yer, yaklaşık yirmi bin nüfuslu bir bozkır kasabasıydı. Ama demiryoluyla hem cephelere hem İstanbul'a bağlıydı. Vardıkları gün o telgrafı çektiler: Heyetin merkezi, şimdilik Ankara'ydı. Oysa yol arkadaşı Mazhar Müfit'in hatıratına göre karar çoktan verilmişti. Ankara daimî merkez olacaktı. Bunu gizli tuttular. 13 Ekim 1923'te Ankara başkent oldu. Siz Ankara'yı tek kelimeyle nasıl anlatırdınız?
+Ankara'nın kaderi, bir telgraftaki tek kelimede saklıydı: Şimdilik. 18 Aralık 1919'da Mustafa Kemal ve arkadaşları, üç eski otomobille Sivas'tan yola çıktı. Kar yağıyordu. Yol arkadaşı Mazhar Müfit Bey'in arabasının lastiği üç kez patladı, araba sonunda kara saplandı. Heyet dokuz gün sonra Ankara'ya vardı. Ankara o zaman yaklaşık yirmi bin nüfuslu bir bozkır kasabasıydı. Ama bu kasaba, demiryoluyla hem cephelere hem İstanbul'a bağlıydı. Heyet vardığı gün bir telgraf çekti ve merkezinin şimdilik Ankara olduğunu bildirdi. Oysa Mazhar Müfit Bey'in hatıratına göre heyet kararı çoktan vermişti. Ankara kalıcı merkez olacaktı, ama heyet bunu gizli tuttu. 13 Ekim 1923'te Meclis Ankara'yı başkent ilan etti. Siz Ankara'yı tek kelimeyle nasıl anlatırdınız?
+
+105 kelime (~40 sn). 95'in üstünde, çünkü her cümleye öznesi yazıldı ("araba", "heyet", "Meclis"); kısaltınca kim ne yaptı belirsizleşiyordu.
 
 ## Yedek kancalar
 

@@ -155,6 +155,25 @@ Metin sesli okunacak. Her cümleyi içinden okuyup dene: bir nefeste söylenemiy
 - **Günlük kelime:** "akabinde, binaenaleyh, mezkûr" yok. "Sonra, bu yüzden, o" var.
 - **Tartışmalıyı tartışmalı söyle:** "çoğu uzmana göre", "tam bilmiyoruz".
 
+### Anlaşılırlık: özne ve olay kurgusu (Şakir'in uyarısı, 25 Aralık 2026)
+
+Şakir metni ilk kez okuyan biri gibi okur. Kimin ne yaptığı anlaşılmıyorsa metin başarısızdır. Bilgiler doğru
+olsa bile olay kurgusu kopuksa o metin teslim edilmez. Kısalık anlaşılırlığın önüne geçmez: özneyi yazmak
+kelime sayısını aşırıyorsa başka bir şeyi kes, özneyi değil.
+- **Her cümlede kimin yaptığı belli olsun.** Özne bir önceki cümleden açıkça anlaşılmıyorsa yaz: "Sonra yolunu
+  kaybetti" değil, "Araba geride kaldı, karda yolunu kaybetti". Özne fazla gelirse Şakir kırpar, ama eksik özneyi
+  o tamamlamak zorunda kalmamalı.
+- **Edilgen cümle kurma, yapanı söyle:** "Bir tebliğ yayımlandı" değil, "Heyet bir tebliğ yayımladı";
+  "Kurbanlar kesildi" değil, "Ankaralılar kurban kesti". Yapanı bilmiyorsan o cümleyi yazma.
+- **Fiilsiz sayma ya da kopuk parça yazma:** "Kayseri, Mucur, Kırşehir." gibi tek başına bir isim dizisi değil,
+  "Heyet Kayseri, Mucur ve Kırşehir'den geçti." Tek istisna 2-4 kelimelik dönüm cümlesidir ("Ama kurtuluşu çizmedi.").
+- **Olayları sırayla ve sebep-sonuçla bağla:** her cümle bir öncekinden doğsun. Yer, kişi ya da nesne ilk
+  geçtiği anda tanıtılır ("yol arkadaşı Mazhar Müfit Bey"). Adı geçmeden "o kasaba", "vardıkları yer" deme.
+- **Benzetmeyi somut olaya bağla:** "o kelime silindi" gibi soyut bir cümle yerine önce olayı söyle ("Meclis
+  Ankara'yı başkent ilan etti"), benzetmeyi sonra kur.
+- **Teslimden önce test et:** metni hiç bilmeyen biri gibi baştan oku. Her cümle için "kim, ne yaptı?" sorusunun
+  cevabı o cümlede ya da bir öncekinde açıkça yoksa cümleyi düzelt.
+
 Yasak: "Hiç düşündünüz mü", "Peki ama neden?", "Gelin birlikte", "Bu videoda", "büyüleyici", "eşsiz",
 "inanılmaz", "şok edici", "akıllara durgunluk veren", "tarihin tozlu sayfaları", "tarihin derinliklerinde",
 "derin izler bıraktı", "sırlarla dolu", "adeta" (en fazla bir benzetme), anlamsız üçlü saymalar,
