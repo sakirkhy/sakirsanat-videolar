@@ -11,3 +11,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (haftada 2-3), [DÜNYA] büyü
 - 2026-12-22 · Medusa'nın Salı (Géricault) · Géricault neden kurtuluşu değil, geminin geçip gittiği anı çizdi? [SANAT]
 - 2026-12-22 · Van Gogh'un kulağı (Gabrielle) · Van Gogh kulağını kime verdi? [SANAT]
 - 2026-12-25 · Bir Gecede 585 Yıl (alaturka saat, 697 ve 698 sayılı kanunlar) · Türkiye'de saatler neden akşam on ikiyi gösteriyordu, yıl nasıl bir gecede 585 ileri atladı? [TR]
+- 2026-12-26 · Şimdilik: Ankara'ya Karda Dokuz Gün (Heyet-i Temsiliye'nin Ankara'ya gelişi, 27 Aralık 1919) · Mustafa Kemal neden Ankara'yı seçti, o gün yazılan "şimdilik" ne zaman bitti? [TR]
