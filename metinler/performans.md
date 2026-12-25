@@ -1,0 +1,16 @@
+# Video performansı
+
+Günlük metin görevi günceller (Windsor.ai, yalnızca okuma). Geçilme = Instagram'da ilk 3 saniyede geçenlerin oranı.
+İlk yedi satır 25 Aralık 2026 sabahı alındı; izlenmeler o günkü toplamdır.
+
+| Yayın | Video | Süre | Açılış karesi | IG izlenme | IG geçilme | IG ort. izleme | IG paylaşım | IG yorum | YouTube | TikTok |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2026-12-19 | Mona Lisa | 53 sn | (bakılmadı) | 1448 | %35 | 16,8 sn | 3 | 0 | 1257 | 112 |
+| 2026-12-19 | Beş Füze (Petrov) | 51 sn | karanlık gökyüzü, tarih | 227 | %54 | 16,5 sn | 1 | 0 | 1230 | 152 |
+| 2026-12-20 | Gökten Düşen Kız | 52 sn | bulutlar, tarih | 1790 | %38 | 21,9 sn | 0 | 0 | 2010 | 221 |
+| 2026-12-21 | Kalbi Orada Kaldı (Kanuni) | 53 sn | kalabalık minyatür | 214 | %56 | 13,4 sn | 0 | 0 | 1302 | 554 |
+| 2026-12-22 | Batmayan Kadın (Violet) | 63 sn | tek kişi, portre | 1563 | %33 | 21,3 sn | 4 | 0 | 2480 | 147 |
+| 2026-12-23 | Van Gogh'un Kulağı | 58 sn | tek yüz | 2110 | %45 | 17,7 sn | 9 | 0 | 1207 | 109 |
+| 2026-12-24 | Medusa'nın Salı | 43 sn | tek ayrıntı, halka | 1472 | %28 | 15,8 sn | 1 | 0 | 1315 | 108 |
+
+Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli ilk kare, sesli kapanış sorusu.

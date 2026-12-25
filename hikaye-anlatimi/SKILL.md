@@ -1,6 +1,6 @@
 ---
 name: hikaye-anlatimi
-description: Şakir Kahya'nın sanat tarihi ve hikâye anlatıcılığı kanalı için her gün gündemi tarayıp (sanat ve hikâye kanalları, sanat haberleri, müze ve müzayede haberleri, yıl dönümleri) izlenebilir bir konu seçer, görülen geçmiş zamanla doğal bir 1 dakikalık short metni (istenirse ~10 dakikalık uzun metin) yazar, her bilgiyi iki ayrı kontrolden geçirir ve PDF olarak teslim eder. "hikaye anlatımı", "günlük metin", "bugünün metni", "konu bul", "short metni yaz", "uzun video metni" denince kullan. Videoyu üretmek (ses, görsel, render) sakirsanat becerisinin işidir.
+description: Şakir Kahya'nın sanat tarihi ve hikâye anlatıcılığı kanalı için her gün gündemi tarayıp (sanat ve hikâye kanalları, sanat haberleri, müze ve müzayede haberleri, yıl dönümleri) izlenebilir bir konu seçer, görülen geçmiş zamanla doğal bir 30-40 saniyelik short metni (istenirse ~10 dakikalık uzun metin) yazar, her bilgiyi iki ayrı kontrolden geçirir ve PDF olarak teslim eder. "hikaye anlatımı", "günlük metin", "bugünün metni", "konu bul", "short metni yaz", "uzun video metni" denince kullan. Videoyu üretmek (ses, görsel, render) sakirsanat becerisinin işidir.
 ---
 
 # hikaye-anlatimi
@@ -10,8 +10,19 @@ kendisi okur. Bu becerinin işi ona her gün **okumaya hazır, doğruluğu iki k
 vermektir. Kullanıcıyla her zaman Türkçe konuş. Soru sorma: belirsiz yerde en mantıklı kararı ver, sonunda
 tek cümleyle söyle.
 
-Varsayılan iş: **her gün 1 dakikalık short metni** (110-150 kelime). Uzun metin (~10 dk, 1200-1500 kelime)
+Varsayılan iş: **her gün 30-40 saniyelik short metni** (75-95 kelime; hikâye bozuluyorsa en fazla 130). Bkz. "İzlenme kuralları". Uzun metin (~10 dk, 1200-1500 kelime)
 yalnızca Şakir isterse yazılır, aynı kurallarla.
+
+## İzlenme kuralları (25 Aralık 2026 verisi)
+
+İlk yedi videonun Instagram, YouTube ve TikTok verisinden çıktı. Örnek küçük: bunlar kanıtlanmış yasa değil,
+iki haftalık deneme. Yeni veri tersini gösterirse kuralı değiştir ve Şakir'e söyle.
+
+- Instagram'da ilk 3 saniyede geçilme: Petrov %54 (karanlık ekran, tarihle açılış) ve Kanuni %56 (kalabalık minyatür,
+  3 sn aynı kare) yaklaşık 220 izlenmede kaldı. Geçilmesi %28-45 olan beş video 1.450-2.110 izlendi.
+- 43-63 sn'lik videolar Instagram'da ortalama 13-22 sn, TikTok'ta 5-13 sn izlendi.
+- En çok paylaşılan video (Van Gogh, 9 paylaşım) Instagram'da en çok izlenen oldu. Hiçbir videoya yorum gelmedi.
+- Instagram ve YouTube'da en iyi giden kalıplardan biri: tek insan, inanılması zor tek olay (Violet Jessop, Juliane Koepcke).
 
 ## 1. Gündem taraması (her gün)
 
@@ -50,6 +61,9 @@ Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Kanun
 - **Şaşırtıcı somut gerçek:** İzleyicinin "ne?" diyeceği tek bir ayrıntı var mı?
 - **Görsel:** Eser kamu malı mı, yüksek çözünürlüklü görseli var mı (Commons, müze açık erişim)? 20. yüzyıl
   sonrası telifli eserlerde bunu not et.
+- **İnsan:** Merkezde tek bir insan ve onun başına gelen tek bir olay var mı? Kurum, kanun ya da genel dönem
+  anlatan konu, içinden böyle bir insan ya da nesne çıkarılamıyorsa düşük puan alır.
+- **Paylaşma sebebi:** İzleyici bunu kime, ne diyerek gönderir? Tek cümleyle yazılamıyorsa puanı düşür.
 - **Güncellik:** Bu hafta haberi, yıl dönümü ya da kanallarda yükselen bir ilgi var mı? (Bonus, şart değil.)
 - **Kaynak:** En az iki güvenilir, birbirinden bağımsız kaynak bulunabiliyor mu? Bulunmuyorsa konuyu ele.
 
@@ -95,7 +109,17 @@ Atölyesine kapandı. Sekiz ay dışarı çıkmadı."
 - Şimdiki zaman sadece **ekrandaki esere işaret ederken** kullanılır: "Şu lekeyi görüyor musunuz? O bir gemi."
   "Bütün kollar o lekeye uzanıyor."
 
-### Yapı (short, 45-60 sn, 110-150 kelime)
+### Yapı (short, 30-40 sn, 75-95 kelime)
+
+**Uzunluk kuralı:** Önce 75-95 kelimeyi dene. Kısaltınca neden-sonuç bağı kopuyor, ödül havada kalıyor ya da metin
+madde listesi gibi okunuyorsa zorlama: 130 kelimeye kadar uzun bırak ve nedenini tek cümleyle yaz. Kısaltırken önce yer adı
+sıralamalarını, ikinci derece tarihleri ve tekrar eden bağlamı at. Doğruluk kaydını ("hatırata göre") asla atma.
+
+**İlk kare:** Metnin en üstüne `[İLK KARE: ...]` yaz. Tek, büyük ve aydınlık bir özne: yüz, el, nesne ya da işaret edilen
+ayrıntı. Karanlık ekran, manzara, harita ya da kalabalık sahne olmaz. İkinci görüntü en geç 2-2,5. saniyede gelir.
+
+**Üç kanca yaz, birini seç:** Üç farklı kalıptan üç ilk cümle yaz (en fazla 10-12 kelime). Şunu sor: sesi kapalı izleyen biri
+ilk 2 saniyede neyi merak eder? En güçlüsünü metne koy, diğer ikisini PDF'te yedek olarak ver.
 
 1. **Kanca (ilk cümle, 0-3 sn):** somut ve çarpıcı. İsim ve tarihle başlama. Kalıplar:
    - Görüntüye işaret: "Şu lekeyi görüyor musunuz? O bir gemi."
@@ -103,12 +127,14 @@ Atölyesine kapandı. Sekiz ay dışarı çıkmadı."
      kabuslarını çizdi."
    - Gündelik ayrıntı + ürkütücü gerçek: "Bu tabloya her sabah kahvaltı ederken baktı."
    - Yanlış bilinen: "Bu tablonun adını ressam koymadı."
-2. **Bağlam (3-15 sn):** kim, ne zaman, nerede. Yalnızca gereken kadar. İsim burada, çoğu zaman zirvesindeyken verilir.
-3. **Tırmanış (15-35 sn):** işler kötüleşti ya da tuhaflaştı. Her cümle bir öncekinden daha somut.
+2. **Bağlam (3-9 sn):** kim, ne zaman, nerede. Yalnızca gereken kadar. İsim burada, çoğu zaman zirvesindeyken verilir.
+3. **Tırmanış (9-24 sn):** işler kötüleşti ya da tuhaflaştı. Her cümle bir öncekinden daha somut.
 4. **Dönüm (tek an):** 2-4 kelimelik cümle. "Tuvale değil." "Ama kurtuluşu çizmedi."
-5. **Ödül (35-50 sn):** kancadaki soru kapanır. Cevap tek bir somut ayrıntıdadır.
-6. **Kapanış (son cümle):** açılıştaki kelimeye ya da görüntüye döner (döngü). "Tam videoyu izleyin",
-   ahlak dersi, "günümüzde bile hâlâ…" yok.
+5. **Ödül (24-34 sn):** kancadaki soru kapanır. Cevap tek bir somut ayrıntıdadır.
+6. **Kapanış (son cümle):** açılıştaki kelimeye ya da görüntüye döner (döngü). Uygunsa bu son cümle, tek kelimeyle
+   ya da taraf seçerek cevaplanabilen **somut bir soru** olur ve sesli okunur ("Siz Ankara'yı tek kelimeyle nasıl
+   anlatırdınız?"). "Sizce?", "Ne düşünüyorsunuz?" gibi genel soru olmaz. Trajedide, ölümde soru zorlama; döngü cümlesiyle bitir.
+   "Tam videoyu izleyin", ahlak dersi, "günümüzde bile hâlâ…" yok.
 
 Her cümleden sonra köşeli parantezle görsel notu yaz: `[Satürn'ün yüzü, yakın]`, `[rakam kartı: 15]`,
 `[turuncu kart: "Tuvale değil."]`. Bir shortta en fazla 2 rakam kartı, 1 turuncu kart.
@@ -135,6 +161,8 @@ Yasak: "Hiç düşündünüz mü", "Peki ama neden?", "Gelin birlikte", "Bu vide
 "sadece X değil aynı zamanda Y" kalıbı, her paragrafı soruyla bitirmek, birden fazla "gizemli".
 
 ### Örnek (onaylanmış metin, Medusa'nın Salı)
+
+Dil ve ritim için örnektir; eski uzunluk kuralıyla yazıldı, uzunluğunu örnek alma.
 
 > Şu ufuktaki minicik lekeyi görüyor musunuz? O bir gemi. Bu tablodaki herkes, o geminin kendilerini görmesi
 > için yalvarıyordu. 1816'da Fransız fırkateyni Medusa, Afrika açıklarında karaya oturdu. Vali ve subaylar
@@ -171,7 +199,8 @@ Sonra yasak kelime listesini ve görülen geçmiş zaman kuralını son kez tara
 
 **PDF** (Playwright ile HTML'den, A4, gövde 11 pt, Türkçe karakterler düzgün). Bölümler:
 1. Konu ve videonun sorusu, neden bugün (gündem bağı).
-2. **Okunacak metin** (görsel notlarıyla), kelime sayısı ve tahmini süre.
+2. **Okunacak metin** (ilk kare ve görsel notlarıyla), kelime sayısı, tahmini süre, iki yedek kanca. Sabitlenecek ilk yorum
+   (Şakir kendi yazar): kapanıştaki soru ya da Şakir'in kendi cevabına yer açan tek cümle.
 3. Başlık önerileri (2-3; kalıplar: iki kelimelik büyük harf metafor "SAĞIRIN EVİ", ya da "Medusa'nın Salı:
    Görmeden Geçen Gemi"), açıklama (1-2 cümle + künye), 3 hashtag (`#tarih #sanat #<sanatçı>`), müzik ruhu
    (`huzunlu`, `gizem`, `gerilim`, `umut`, `masal`).
@@ -185,6 +214,11 @@ Sonra yasak kelime listesini ve görülen geçmiş zaman kuralını son kez tara
 8. Kaynaklar (bağlantılı liste).
 
 Dosya adı: `YYYY-AA-GG Konu.pdf` (yalnızca harf, rakam, boşluk, `. _ -`).
+
+**Performans takibi:** Windsor.ai bağlıysa (yalnızca okuma) her gün `metinler/performans.md`'yi güncelle: yayınlanalı en az
+48 saat olmuş ve tabloda olmayan videolar için süre, ilk kare, kanca kalıbı, Instagram izlenme, geçilme oranı, ortalama izleme, paylaşım,
+yorum, YouTube ve TikTok izlenme. 8 Ocak 2027'de kısa videoları (≤40 sn) öncekilerle karşılaştır, sonucu "Bugünün önerisi"nde söyle.
+Günlük küçük dalgalanmadan sonuç çıkarma.
 
 **Kayıt:** Metni `metinler/YYYY-AA-GG-konu.md` olarak depoya yaz, `metinler/konular.md`'ye
 `- YYYY-AA-GG · Konu · videonun sorusu` satırını ekle (gh api contents ile ya da git push). Böylece ertesi gün

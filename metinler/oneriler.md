@@ -8,3 +8,4 @@ Günlük metin görevi her gün bir öneri ekler, aynısını tekrar etmez.
 - 2026-12-22 · İki haftada bir 8-10 dakikalık uzun video; en çok tutan shortun konusundan.
 - 2026-12-24 · YouTube Shorts'ta her shortun "İlgili video" alanına aynı türden önceki bir videoyu bağla (25 Aralık videosu için Kanuni'nin "Kalbi Orada Kaldı"); short izleyicisini kanalın en çok beğenilen videosuna tek dokunuşla taşır.
 - 2026-12-25 · Şehre bağlı videoları Instagram Reels ve TikTok'ta konum etiketiyle paylaş (26 Aralık videosu için "Ankara"); konum sayfasına bakan yerel izleyiciye takip etmeyenlere ulaşmanın bedava yolu.
+- 2026-12-25 · İki haftalık deneme: 30-40 sn'lik metin, tek özneli aydınlık ilk kare, sonda tek kelimeyle cevaplanan sesli soru ve sabitlenmiş ilk yorum. Sonuç 8 Ocak 2027'de `performans.md`'den okunur.
