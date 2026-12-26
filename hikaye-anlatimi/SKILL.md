@@ -73,7 +73,7 @@ Diğer iki adayı PDF'in sonunda "Yedek konular" diye tek satırla ver.
 takipçi getiren tek video) ve YouTube'da (20 beğeni, diğerlerinin iki katı) en çok beğenilen video oldu. İzleyici
 kendi tarihine ve herkesin bildiği büyük olaylara daha çok bağlanıyor. Konular üç türden seçilir:
 
-1. **[TR] Türkiye'nin hikâyesi (haftada 2-3 gün):** Osmanlı ve Cumhuriyet tarihi, Atatürk, Kurtuluş Savaşı,
+1. **[TR] Türkiye'nin hikâyesi (zorunlu değil):** Osmanlı ve Cumhuriyet tarihi, Atatürk, Kurtuluş Savaşı,
    Türk sanatı ve sanatçıları, Türkiye'deki eserler ve yerler. Örnekler: Atatürk'ün hayatından belgeli anlar (Samsun'a
    çıkış, Nutuk, Harf Devrimi'nde kara tahta başında, Dolmabahçe'deki son günleri), Çanakkale, Mimar Sinan,
    Osman Hamdi, Hoca Ali Rıza, Şeker Ahmed Paşa, Levni, Matrakçı Nasuh, Topkapı ve Ayasofya, Osmanlı'dan gerçek
@@ -83,7 +83,7 @@ kendi tarihine ve herkesin bildiği büyük olaylara daha çok bağlanıyor. Kon
    mezarı, büyük keşifler ve icatlar, hayatta kalma hikâyeleri (Petrov, Juliane Koepcke, Violet Jessop çizgisi).
 3. **[SANAT] Dünya sanatı:** tek eser, tek soru (Van Gogh'un kulağı, Medusa'nın Salı çizgisi).
 
-Kural: `konular.md`'deki son 7 günde [TR] konusu 2'den azsa bugünün konusu [TR] olur. Aynı tür üç gün üst üste
+Kural (Şakir, 26 Aralık 2026): ağırlık [SANAT] konularında. [TR] konusu zorunlu değildir, yalnızca hikâye iyiyse seçilir. [SANAT] dışında aynı tür üç gün üst üste
 gelmez. Her yeni satırın sonuna türünü yaz ([TR], [DÜNYA] ya da [SANAT]).
 
 Kaynak kuralı her türde aynıdır. Ek olarak:

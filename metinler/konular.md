@@ -1,7 +1,7 @@
 # Yazılan ve yapılan konular
 
 Günlük metin görevi burayı okur, aynı konuyu tekrar yazmaz. Her yeni metin bir satır ekler.
-Her satırın sonuna türünü yaz: [TR] Türkiye (haftada 2-3), [DÜNYA] büyük olaylar, [SANAT] dünya sanatı.
+Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] büyük olaylar, [SANAT] dünya sanatı.
 
 - (önceki video) · Kalbi Orada Kaldı · Kanuni Sultan Süleyman'ın Zigetvar'da kalan kalbi [TR]
 - (önceki video) · BEŞ FÜZE · Stanislav Petrov [DÜNYA]

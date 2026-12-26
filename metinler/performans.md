@@ -21,5 +21,5 @@ Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli 
 
 İlk saniyeye göre kalan izleyici: Violet 4. sn %92, 10. sn %60 · Kanuni %81, %59 · Juliane %84, %59 · Van Gogh %84, %45.
 Düşüş 5-10. saniyede, kancadan sonra özgeçmişe ya da karanlık rakam kartına geçilen yerde. Örnek küçük.
-Şakir'le kararlaştırılan deneme (10 Ocak 2027'ye kadar): ilk 12 saniyede karanlık kart ve özgeçmiş yok; haftada 3 sanat, 2 Türkiye, 2 hayat hikâyesi (Şakir daha çok sanat istedi); 30-40 sn. Hedef: 10. saniyede %70 izleyici, en az bir videoda 5.000 izlenme.
+Şakir'le kararlaştırılan deneme (10 Ocak 2027'ye kadar): ilk 12 saniyede karanlık kart ve özgeçmiş yok; ağırlık sanatta, araya hayat hikâyesi; Türkiye konusu zorunlu değil, iyi hikâye varsa yapılır (Şakir, 26 Aralık); 30-40 sn. Hedef: 10. saniyede %70 izleyici, en az bir videoda 5.000 izlenme.
 YouTube kanal adı "Şakir Kahya" olarak kalacak (Şakir'in kararı).
