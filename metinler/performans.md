@@ -14,3 +14,5 @@ Günlük metin görevi günceller (Windsor.ai, yalnızca okuma). Geçilme = Inst
 | 2026-12-24 | Medusa'nın Salı | 43 sn | tek ayrıntı, halka | 1472 | %28 | 15,8 sn | 1 | 0 | 1315 | 108 |
 
 Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli ilk kare, sesli kapanış sorusu.
+
+26 Aralık 2026 kontrolü: 48 saati dolan yeni video yok (25 Aralık videosu ilk ~23 saatte IG 1.371 izlenme, 2 paylaşım, kanalın ilk yorumu; 28 Aralık'ta tabloya girer).

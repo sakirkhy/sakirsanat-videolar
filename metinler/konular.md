@@ -12,3 +12,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (haftada 2-3), [DÜNYA] büyü
 - 2026-12-22 · Van Gogh'un kulağı (Gabrielle) · Van Gogh kulağını kime verdi? [SANAT]
 - 2026-12-25 · Bir Gecede 585 Yıl (alaturka saat, 697 ve 698 sayılı kanunlar) · Türkiye'de saatler neden akşam on ikiyi gösteriyordu, yıl nasıl bir gecede 585 ileri atladı? [TR]
 - 2026-12-26 · Şimdilik: Ankara'ya Karda Dokuz Gün (Heyet-i Temsiliye'nin Ankara'ya gelişi, 27 Aralık 1919) · O gün yazılan "şimdilik" kelimesinin arkasında ne vardı? [TR]
+- 2026-12-27 · Darwin'in Burnu (Beagle'ın yola çıkışı, 27 Aralık 1831) · Evrim teorisinin babası neden az kalsın o gemiye alınmıyordu? [DÜNYA]
