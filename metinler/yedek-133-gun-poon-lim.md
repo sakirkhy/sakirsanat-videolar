@@ -1,6 +1,6 @@
 # Okyanusta 133 Gün: Poon Lim
 
-- Yayın: 2026-12-28, 11:00 · Tür: [DÜNYA] · Tek kişi, ölüm kalım
+- YEDEK, yayın tarihi yok · Tür: [DÜNYA] · Tek kişi, ölüm kalım
 - Soru: Zar zor yüzen bir adam okyanusta 133 gün nasıl hayatta kaldı?
 - Müzik: gerilim · Hashtag: #tarih #hikaye #hayattakalma
 - Başlık: Okyanusta 133 Gün Tek Başına
