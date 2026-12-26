@@ -16,3 +16,10 @@ Günlük metin görevi günceller (Windsor.ai, yalnızca okuma). Geçilme = Inst
 Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli ilk kare, sesli kapanış sorusu.
 
 26 Aralık 2026 kontrolü: 48 saati dolan yeni video yok (25 Aralık videosu ilk ~23 saatte IG 1.371 izlenme, 2 paylaşım, kanalın ilk yorumu; 28 Aralık'ta tabloya girer).
+
+## 26 Aralık 2026 analizi (YouTube izleyici tutma, dört video)
+
+İlk saniyeye göre kalan izleyici: Violet 4. sn %92, 10. sn %60 · Kanuni %81, %59 · Juliane %84, %59 · Van Gogh %84, %45.
+Düşüş 5-10. saniyede, kancadan sonra özgeçmişe ya da karanlık rakam kartına geçilen yerde. Örnek küçük.
+Şakir'le kararlaştırılan deneme (10 Ocak 2027'ye kadar): ilk 12 saniyede karanlık kart ve özgeçmiş yok; haftada 4 hayatta kalma ya da tek kişi, 2 Türkiye, 1 sanat; 30-40 sn. Hedef: 10. saniyede %70 izleyici, en az bir videoda 5.000 izlenme.
+YouTube kanal adı "Şakir Kahya" olarak kalacak (Şakir'in kararı).
