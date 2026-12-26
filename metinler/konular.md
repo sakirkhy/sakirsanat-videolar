@@ -15,3 +15,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - 2026-12-27 · Darwin'in Burnu (Beagle'ın yola çıkışı, 27 Aralık 1831) · Evrim teorisinin babası neden az kalsın o gemiye alınmıyordu? [DÜNYA]
 - (yedek, metni hazır, tarihi yok) · Okyanusta 133 Gün (Poon Lim) · Zar zor yüzen bir adam okyanusta 133 gün nasıl hayatta kaldı? [DÜNYA]
 - 2026-12-28 · Sahte Vermeer (Han van Meegeren) · Bir ressam neden kendi tablosunun sahte olduğunu kanıtlamak zorunda kaldı? [SANAT]
+- 2026-12-29 · Kesik Baştaki Yüz (Caravaggio, Davut ve Golyat) · Caravaggio neden kesik bir başa kendi yüzünü çizdi? [SANAT]
