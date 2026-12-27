@@ -6,11 +6,11 @@
 - Başlık: Bu Ressam Sahtekâr Olduğunu Kanıtlamak Zorundaydı
 - Kurgu kuralı: ilk 12 saniyede karanlık kart, tarih ya da özgeçmiş yok.
 
-- Sürüm 2 (27 Aralık, Şakir: "okuması ve anlaması aşırı zor"): kısa cümle, olay sırasıyla anlatım. Ressamın adı seslendirilmez, videoda künyeyle yazılır.
+- Sürüm 3 (27 Aralık): sürüm 1 zor, sürüm 2 kopuk ve düz bulundu. Cümleler sebep-sonuçla birbirine bağlandı. Ressamın adı seslendirilmez, künyeyle yazılır.
 
 ## Düz metin
 
-Bu ressam, ölümden kurtulmak için sahtekâr olduğunu kanıtladı. Savaş yıllarında bir tablo yaptı ve onu ünlü ressam Vermeer'in tablosu diye sattı. Tablo, Nazi lideri Göring'in eline geçti. Savaş bitince polis ressamı yakaladı. Onu, ülkenin hazinesini düşmana satmakla suçladı. Bu suçun cezası ölümdü. Ressam, "O tablo sahte, onu ben yaptım" dedi. Ama ona inanmadılar. O da tanıkların önünde yeni bir sahte tablo yaptı. Böylece ölümden kurtuldu. Ama sahtecilikten bir yıl hapis cezası aldı. Hapse giremeden kalp krizinden öldü. Sizce o bir usta mıydı, yoksa sahtekâr mı?
+Bu ressamı ölümden, sahtekârlığı kurtardı. Savaş yeni bitmişti ve Nazi lideri Göring'in koleksiyonundan çok değerli bir Vermeer tablosu çıktı. Hollanda polisi tabloyu kimin sattığını araştırdı ve bu ressamın kapısına dayandı. Çünkü ülkenin hazinesini Nazilere satmak vatana ihanetti ve cezası idamdı. Ressam sonunda her şeyi itiraf etti: "O tablo Vermeer'in değil, onu ben yaptım." Ama kimse ona inanmadı, çünkü uzmanlar bile onun sahte tablolarını gerçek sanmıştı. Bunun üzerine ressam fırçayı eline aldı ve tanıkların gözü önünde yeni bir Vermeer yaptı. Böylece herkesin vatan haini sandığı adam, bir anda Göring'i kandıran adam oldu. İdamdan kurtuldu ama sahtecilikten bir yıl hapis cezası aldı. Onu da yatmadı, hapse giremeden kalp krizinden öldü. Sizce bu adam bir sahtekâr mıydı, yoksa bir dâhi mi?
 
 ## Yedek kancalar
 
