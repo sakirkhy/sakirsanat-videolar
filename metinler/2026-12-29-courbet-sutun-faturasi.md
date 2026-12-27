@@ -1,6 +1,6 @@
 # Sütunun Faturası: Gustave Courbet
 
-- Yayın: 2026-12-30, 11:00 · Tür: [SANAT] · Bağ: Courbet 31 Aralık 1877'de öldü (149. yıl, yayından bir gün sonra)
+- Yayın: 2026-12-29, 11:00 · Tür: [SANAT] · Bağ: Courbet 31 Aralık 1877'de öldü (149. yıl, yayından bir gün sonra)
 - Soru: Bir ressama neden devrilen bir sütunun faturası kesildi?
 - Müzik: gerilim · Hashtag: #tarih #sanat #courbet
 - Başlık: SÜTUNUN FATURASI · yedek: Bu Ressama Bir Sütunun Faturası Kesildi

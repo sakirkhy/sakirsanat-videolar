@@ -1,6 +1,6 @@
 # Kesik Baştaki Yüz: Caravaggio
 
-- Yayın: 2026-12-29, 11:00 · Tür: [SANAT] · Eser: Davut ve Golyat'ın Başı, Galleria Borghese, Roma
+- Yayın: 2026-12-28, 11:00 · Tür: [SANAT] · Eser: Davut ve Golyat'ın Başı, Galleria Borghese, Roma
 - Soru: Caravaggio neden kesik bir başa kendi yüzünü çizdi?
 - Müzik: gerilim · Hashtag: #sanat #tarih #caravaggio
 - Başlık: Kesik Başa Kendi Yüzünü Çizen Ressam

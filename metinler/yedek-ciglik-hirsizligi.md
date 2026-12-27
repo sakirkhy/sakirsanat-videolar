@@ -1,6 +1,6 @@
 # Teşekkür Notu Bırakan Hırsızlar: Çığlık
 
-- Yayın: 2026-12-29, 11:00 (öneri) · Tür: [SANAT]
+- YEDEK, yayın tarihi yok · Tür: [SANAT]
 - Soru: Hırsızlar Çığlık'ı nasıl elli saniyede çaldı?
 - Müzik: gerilim · Hashtag: #sanat #tarih #munch
 - Başlık: Tabloyu Çalıp Teşekkür Notu Bıraktılar
