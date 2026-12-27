@@ -16,3 +16,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - (yedek, metni hazır, tarihi yok) · Okyanusta 133 Gün (Poon Lim) · Zar zor yüzen bir adam okyanusta 133 gün nasıl hayatta kaldı? [DÜNYA]
 - 2026-12-28 · Sahte Vermeer (Han van Meegeren) · Bir ressam neden kendi tablosunun sahte olduğunu kanıtlamak zorunda kaldı? [SANAT]
 - 2026-12-29 · Kesik Baştaki Yüz (Caravaggio, Davut ve Golyat) · Caravaggio neden kesik bir başa kendi yüzünü çizdi? [SANAT]
+- 2026-12-30 · Sütunun Faturası (Gustave Courbet, Vendôme Sütunu) · Bir ressama neden devrilen bir sütunun faturası kesildi? [SANAT]

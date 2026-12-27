@@ -23,3 +23,5 @@ Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli 
 Düşüş 5-10. saniyede, kancadan sonra özgeçmişe ya da karanlık rakam kartına geçilen yerde. Örnek küçük.
 Şakir'le kararlaştırılan deneme (10 Ocak 2027'ye kadar): ilk 12 saniyede karanlık kart ve özgeçmiş yok; ağırlık sanatta, araya hayat hikâyesi; Türkiye konusu zorunlu değil, iyi hikâye varsa yapılır (Şakir, 26 Aralık); 30-40 sn. Hedef: 10. saniyede %70 izleyici, en az bir videoda 5.000 izlenme.
 YouTube kanal adı "Şakir Kahya" olarak kalacak (Şakir'in kararı).
+
+27 Aralık 2026 kontrolü (sabah): 48 saati dolan yeni video yok. 25 Aralık videosu (08:02 UTC) 27 Aralık 11:02'de 48 saati doldurur; o an IG 1.379 izlenme, %50 geçilme, 16,0 sn ort. izleme, 3 paylaşım, 2 yorum. 26 Aralık videosu ilk ~22 saatte IG 1.399 izlenme, %42 geçilme, 13,4 sn, 1 paylaşım.
