@@ -6,9 +6,11 @@
 - Başlık: Bu Ressam Sahtekâr Olduğunu Kanıtlamak Zorundaydı
 - Kurgu kuralı: ilk 12 saniyede karanlık kart, tarih ya da özgeçmiş yok.
 
+- Sürüm 2 (27 Aralık, Şakir: "okuması ve anlaması aşırı zor"): kısa cümle, olay sırasıyla anlatım. Ressamın adı seslendirilmez, videoda künyeyle yazılır.
+
 ## Düz metin
 
-Bu ressam, idamdan kurtulmak için kendi tablosunun sahte olduğunu kanıtlamak zorundaydı. Çünkü o tablo, Nazi lideri Göring'in koleksiyonundan çıkmıştı. Göring onu büyük usta Vermeer'in eseri sanıyordu. Hollanda polisi de ressamı, ülkenin bir hazinesini düşmana satmakla suçladı. Ressam ise "O tabloyu ben yaptım" dedi. Çoğu kişi ona inanmadı. Bunun üzerine ressam, tanıkların önünde fırçayı eline aldı ve yeni bir sahte Vermeer yaptı. Bu adamın adı Han van Meegeren'di. 1947'de mahkeme onu düşmanla iş birliğinden değil, sahtecilikten suçlu buldu ve bir yıl hapis cezası verdi. Van Meegeren hapse giremeden kalp krizinden öldü. Siz olsanız ona ne derdiniz: usta mı, sahtekâr mı?
+Bu ressam, ölümden kurtulmak için sahtekâr olduğunu kanıtladı. Savaş yıllarında bir tablo yaptı ve onu ünlü ressam Vermeer'in tablosu diye sattı. Tablo, Nazi lideri Göring'in eline geçti. Savaş bitince polis ressamı yakaladı. Onu, ülkenin hazinesini düşmana satmakla suçladı. Bu suçun cezası ölümdü. Ressam, "O tablo sahte, onu ben yaptım" dedi. Ama ona inanmadılar. O da tanıkların önünde yeni bir sahte tablo yaptı. Böylece ölümden kurtuldu. Ama sahtecilikten bir yıl hapis cezası aldı. Hapse giremeden kalp krizinden öldü. Sizce o bir usta mıydı, yoksa sahtekâr mı?
 
 ## Yedek kancalar
 
