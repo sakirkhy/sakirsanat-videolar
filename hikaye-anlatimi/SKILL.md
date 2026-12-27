@@ -163,6 +163,11 @@ Metin sesli okunacak. Her cümleyi içinden okuyup dene: bir nefeste söylenemiy
 Şakir metni ilk kez okuyan biri gibi okur. Kimin ne yaptığı anlaşılmıyorsa metin başarısızdır. Bilgiler doğru
 olsa bile olay kurgusu kopuksa o metin teslim edilmez. Kısalık anlaşılırlığın önüne geçmez: özneyi yazmak
 kelime sayısını aşırıyorsa başka bir şeyi kes, özneyi değil.
+- **Az kişi, az kurum, az tarih (Şakir, 27 Aralık 2026):** Metinde tek kahraman ve en fazla iki taraf olur. Kurum
+  kalabalığı (Komün, Meclis, hükümet, mahkeme...) anlaşılmayı bozar: bir grup ya da kurum ilk geçtiği yerde sade
+  kelimeyle anlatılır ("Paris halkı ayaklandı ve şehrin yönetimini ele geçirdi"), özel adı gerekmiyorsa hiç verilmez.
+  En fazla iki tarih. Hikâyeye gerekmeyen yan olayı (öneri, ara karar) at. Örnek: Courbet metni sürüm 1 (Komün, Meclis,
+  hükümet, dört tarih) anlaşılmadı; sürüm 2 (Courbet, ayaklanmacılar, hükümet, iki tarih) "harika" bulundu.
 - **Her cümlede kimin yaptığı belli olsun.** Özne bir önceki cümleden açıkça anlaşılmıyorsa yaz: "Sonra yolunu
   kaybetti" değil, "Araba geride kaldı, karda yolunu kaybetti". Özne fazla gelirse Şakir kırpar, ama eksik özneyi
   o tamamlamak zorunda kalmamalı.
