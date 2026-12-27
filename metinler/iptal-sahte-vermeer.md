@@ -1,6 +1,6 @@
 # Tablosunun Sahte Olduğunu Kanıtlayan Ressam: Han van Meegeren
 
-- Yayın: 2026-12-28, 11:00 · Tür: [SANAT] · Ölüm yıl dönümü: 30 Aralık 1947
+- İPTAL (27 Aralık, Şakir: anlaşılmıyor; olay fazla katmanlı) · Tür: [SANAT] · Ölüm yıl dönümü: 30 Aralık 1947
 - Soru: Bir ressam neden kendi tablosunun sahte olduğunu kanıtlamak zorunda kaldı?
 - Müzik: gizem · Hashtag: #sanat #tarih #vermeer
 - Başlık: Bu Ressam Sahtekâr Olduğunu Kanıtlamak Zorundaydı
