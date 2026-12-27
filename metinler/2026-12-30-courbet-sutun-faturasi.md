@@ -5,28 +5,31 @@
 - Müzik: gerilim · Hashtag: #tarih #sanat #courbet
 - Başlık: SÜTUNUN FATURASI · yedek: Bu Ressama Bir Sütunun Faturası Kesildi
 - Kurgu kuralı: ilk 12 saniyede karanlık kart, tarih ya da özgeçmiş yok.
-- Uzunluk: 100 kelime (~40 sn). 95'i aşmasının nedeni: olay sırası (1873 kararı → kaçış → 1877 faturası) kısaltınca yanlış sıraya düşüyor.
+- Uzunluk: 104 kelime (~40 sn). 95'i aşmasının nedeni: olay sırası (1873 kararı → kaçış → 1877 faturası) kısaltınca yanlış sıraya düşüyor.
+- Sürüm 2 (27 Aralık, Şakir: "çok fazla özne, anlaşılmıyor"): Komün/Meclis/hükümet yerine tek kahraman (Courbet) ve iki taraf (ayaklanmacılar, hükümet); Eylül 1870 taşıma önerisi çıkarıldı; tarih sayısı azaltıldı.
 
-## Okunacak metin (görsel notlarıyla)
+## Okunacak metin (görsel notlarıyla, sürüm 2)
 
 [İLK KARE: Courbet'nin "Umutsuz Adam" (Le Désespéré) otoportresi, iri açılmış gözler ve saçlarını tutan eller, yüz yakın plan]
 
-Bu ressama, devrilen bir sütunun faturası kesildi. [aynı yüz, hafif zoom; 2. sn'de geçiş]
-Paris'te, tepesinde Napolyon heykeli duran bronz bir sütun vardı. [Vendôme Sütunu, 1871 öncesi fotoğraf, aşağıdan yukarı kaydır]
-Ressam Gustave Courbet, bu sütunun sökülüp başka yere taşınmasını istedi. [Courbet portre fotoğrafı, Carjat ya da Nadar]
-Sonra Paris Komünü'nün üyesi oldu ve yıkım kararının uygulanmasını istedi. [Komün afişi ya da Courbet karikatürü]
-Komün, 1871 baharında sütunu yere devirdi. [yerde yatan sütunun 1871 fotoğrafı, kalabalık arkada]
-Komün düşünce Courbet altı ay hapis cezası aldı. [Courbet'nin hapishanede yaptığı natürmort ya da Sainte-Pélagie otoportresi]
-Asıl ceza sonra geldi. [turuncu kart: "Asıl ceza sonra geldi."]
-1873'te Meclis, sütunun yeniden dikilmesine ve parasının Courbet'den alınmasına karar verdi. [yeniden dikilen sütun, gravür]
-Courbet İsviçre'ye kaçtı. [Courbet'nin sürgünde yaptığı "Chillon Şatosu", göl]
-Dört yıl sonra fatura kesinleşti: 323 bin frank, yılda 10 bin frank taksitle. [rakam kartı: 323.000 frank]
-Courbet ilk taksiti ödeyemeden, 31 Aralık 1877'de sürgünde öldü. [rakam kartı: 31.12.1877; ardından yine Umutsuz Adam'ın yüzü]
-Siz olsanız bu faturayı kime keserdiniz: ressama mı, Komün'e mi? [ekranda iki seçenek: RESSAM / KOMÜN]
+Bu ressama, yıkılan bir sütunun faturası kesildi. [aynı yüz, hafif zoom; 2. sn'de geçiş]
+Paris'in ortasında, tepesinde Napolyon heykeli olan dev bir sütun vardı. [Vendôme Sütunu, 1871 öncesi fotoğraf, aşağıdan yukarı]
+1871'de Paris halkı ayaklandı ve şehrin yönetimini ele geçirdi. [1871 barikat fotoğrafı]
+Ressam Gustave Courbet de bu yönetimdeydi. [Courbet portre fotoğrafı]
+Courbet sütunun yıkılmasını istedi. [Courbet karikatürü, 1871]
+Ayaklanmacılar da sütunu yere devirdi. [yerde yatan sütun, 1871 fotoğrafı]
+Birkaç ay sonra ayaklanma bastırıldı ve Courbet hapse girdi. [Sainte-Pélagie otoportresi]
+Ama asıl ceza sonra geldi. [turuncu kart: "Asıl ceza sonra geldi."]
+Fransız hükümeti sütunu yeniden diktirmeye karar verdi ve parasını Courbet'den istedi. [yeniden dikilen sütun]
+Courbet İsviçre'ye kaçtı. ["Chillon Şatosu", göl]
+Borcu sonunda belli oldu: 323 bin frank. [rakam kartı: 323.000 frank]
+Courbet her yıl 10 bin frank ödeyecekti. [Courbet'nin yüzü]
+Ama ilk taksiti ödeyemeden, 1877'nin son gününde sürgünde öldü. [rakam kartı: 31.12.1877, sonra yine Umutsuz Adam'ın yüzü]
+Siz olsanız bu faturayı kime keserdiniz: ressama mı, sütunu deviren ayaklanmacılara mı? [ekranda: RESSAM / AYAKLANMACILAR]
 
 ## Düz metin
 
-Bu ressama, devrilen bir sütunun faturası kesildi. Paris'te, tepesinde Napolyon heykeli duran bronz bir sütun vardı. Ressam Gustave Courbet, bu sütunun sökülüp başka yere taşınmasını istedi. Sonra Paris Komünü'nün üyesi oldu ve yıkım kararının uygulanmasını istedi. Komün, 1871 baharında sütunu yere devirdi. Komün düşünce Courbet altı ay hapis cezası aldı. Asıl ceza sonra geldi. 1873'te Meclis, sütunun yeniden dikilmesine ve parasının Courbet'den alınmasına karar verdi. Courbet İsviçre'ye kaçtı. Dört yıl sonra fatura kesinleşti: 323 bin frank, yılda 10 bin frank taksitle. Courbet ilk taksiti ödeyemeden, 31 Aralık 1877'de sürgünde öldü. Siz olsanız bu faturayı kime keserdiniz: ressama mı, Komün'e mi?
+Bu ressama, yıkılan bir sütunun faturası kesildi. Paris'in ortasında, tepesinde Napolyon heykeli olan dev bir sütun vardı. 1871'de Paris halkı ayaklandı ve şehrin yönetimini ele geçirdi. Ressam Gustave Courbet de bu yönetimdeydi. Courbet sütunun yıkılmasını istedi. Ayaklanmacılar da sütunu yere devirdi. Birkaç ay sonra ayaklanma bastırıldı ve Courbet hapse girdi. Ama asıl ceza sonra geldi. Fransız hükümeti sütunu yeniden diktirmeye karar verdi ve parasını Courbet'den istedi. Courbet İsviçre'ye kaçtı. Borcu sonunda belli oldu: 323 bin frank. Courbet her yıl 10 bin frank ödeyecekti. Ama ilk taksiti ödeyemeden, 1877'nin son gününde sürgünde öldü. Siz olsanız bu faturayı kime keserdiniz: ressama mı, sütunu deviren ayaklanmacılara mı?
 
 ## Yedek kancalar
 
@@ -35,7 +38,7 @@ Bu ressama, devrilen bir sütunun faturası kesildi. Paris'te, tepesinde Napolyo
 
 ## Sabitlenecek ilk yorum
 
-Sizce faturayı kim ödemeliydi: ressam mı, Komün mü? Tek kelimeyle yazın.
+Sizce faturayı kim ödemeliydi: ressam mı, ayaklanmacılar mı? Tek kelimeyle yazın.
 
 ## Doğruluk notu
 
