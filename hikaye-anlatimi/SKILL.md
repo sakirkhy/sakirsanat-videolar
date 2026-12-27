@@ -131,9 +131,12 @@ ilk 2 saniyede neyi merak eder? En güçlüsünü metne koy, diğer ikisini PDF'
 3. **Tırmanış (9-24 sn):** işler kötüleşti ya da tuhaflaştı. Her cümle bir öncekinden daha somut.
 4. **Dönüm (tek an):** 2-4 kelimelik cümle. "Tuvale değil." "Ama kurtuluşu çizmedi."
 5. **Ödül (24-34 sn):** kancadaki soru kapanır. Cevap tek bir somut ayrıntıdadır.
-6. **Kapanış (son cümle):** açılıştaki kelimeye ya da görüntüye döner (döngü). Uygunsa bu son cümle, tek kelimeyle
-   ya da taraf seçerek cevaplanabilen **somut bir soru** olur ve sesli okunur ("Siz Ankara'yı tek kelimeyle nasıl
-   anlatırdınız?"). "Sizce?", "Ne düşünüyorsunuz?" gibi genel soru olmaz. Trajedide, ölümde soru zorlama; döngü cümlesiyle bitir.
+6. **Kapanış (son cümle):** açılıştaki kelimeye ya da görüntüye döner (döngü). Kural (Şakir, 27 Aralık 2026):
+   **soru çok iyiyse sorulu, değilse güçlü bir cümleyle bitir.** Çok iyi soru: izleyici tek kelimeyle ya da iki taraftan
+   birini seçerek cevaplayabilir ve cevap vermek ister ("Siz olsanız bu faturayı kime keserdiniz: ressama mı,
+   ayaklanmacılara mı?"). Emin değilsen soru koyma. Soru yoksa son cümle somut bir ayrıntıyla kapanır ("Yeniden dikilen o
+   sütunu hiç görmedi."); soru o zaman yalnızca açıklamaya ve sabitlenmiş ilk yoruma yazılır. "Sizce?", "Ne düşünüyorsunuz?"
+   gibi genel soru hiç olmaz. Trajedide, ölümde soru koyma.
    "Tam videoyu izleyin", ahlak dersi, "günümüzde bile hâlâ…" yok.
 
 Her cümleden sonra köşeli parantezle görsel notu yaz: `[Satürn'ün yüzü, yakın]`, `[rakam kartı: 15]`,
