@@ -12,6 +12,7 @@ Günlük metin görevi günceller (Windsor.ai, yalnızca okuma). Geçilme = Inst
 | 2026-12-22 | Batmayan Kadın (Violet) | 63 sn | tek kişi, portre | 1563 | %33 | 21,3 sn | 4 | 0 | 2480 | 147 |
 | 2026-12-23 | Van Gogh'un Kulağı | 58 sn | tek yüz | 2110 | %45 | 17,7 sn | 9 | 0 | 1207 | 109 |
 | 2026-12-24 | Medusa'nın Salı | 43 sn | tek ayrıntı, halka | 1472 | %28 | 15,8 sn | 1 | 0 | 1315 | 108 |
+| 2026-12-25 | Bir Gecede 585 Yıl (alaturka saat) | 53 sn | (bakılmadı) | 1383 | %50 | 16,1 sn | 3 | 2 | (28 Ara: kota doldu) | 149 |
 
 Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli ilk kare, sesli kapanış sorusu.
 
@@ -25,3 +26,5 @@ Düşüş 5-10. saniyede, kancadan sonra özgeçmişe ya da karanlık rakam kart
 YouTube kanal adı "Şakir Kahya" olarak kalacak (Şakir'in kararı).
 
 27 Aralık 2026 kontrolü (sabah): 48 saati dolan yeni video yok. 25 Aralık videosu (08:02 UTC) 27 Aralık 11:02'de 48 saati doldurur; o an IG 1.379 izlenme, %50 geçilme, 16,0 sn ort. izleme, 3 paylaşım, 2 yorum. 26 Aralık videosu ilk ~22 saatte IG 1.399 izlenme, %42 geçilme, 13,4 sn, 1 paylaşım.
+
+28 Aralık 2026 kontrolü (sabah, 08:45 TSİ): 25 Aralık videosu tabloya girdi (IG ve TikTok 28 Aralık değeri; Windsor'un YouTube kotası dolduğu için YouTube okunamadı, sonraki gün eklenmeli). 26 Aralık videosu 28 Aralık 11:01'de 48 saati doldurur (o an IG 1.399, %42 geçilme, 13,4 sn; TikTok 133). 27 Aralık videosu (Darwin, 37 sn, ilk ~22 saat): IG 1.456 izlenme, %35 geçilme, 19,6 sn ort. izleme (sürenin yarısından fazlası), 0 paylaşım; TikTok 104. Henüz sonuç çıkarılmaz; 8 Ocak'ta bakılır.
