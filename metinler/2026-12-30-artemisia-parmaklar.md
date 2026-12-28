@@ -1,6 +1,6 @@
 # Sıkılan Parmaklar: Artemisia Gentileschi
 
-- Yayın: 2026-12-31, 11:00 (öneri; 30 Aralık Osman Hamdi'nin doğum günü) · Tür: [SANAT] · Eser: Judith Holofernes'in Başını Keserken, Capodimonte, Napoli
+- Yayın: 2026-12-30, 11:00 · Tür: [SANAT] · Eser: Judith Holofernes'in Başını Keserken, Capodimonte, Napoli
 - Soru: Mahkeme neden suçlunun değil, bir ressamın parmaklarını sıktırdı?
 - Müzik: gerilim · Hashtag: #sanat #tarih #artemisiagentileschi
 - Başlık: Mahkeme Bu Ressamın Parmaklarını Sıktırdı

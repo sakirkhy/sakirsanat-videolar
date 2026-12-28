@@ -1,5 +1,7 @@
 # Dinlemeyen Kaplumbağalar: Osman Hamdi Bey
 
+**İPTAL (28 Aralık 2026): Şakir bu konuyu istemiyor. Kullanma, yeniden önerme.**
+
 ## SÜRÜM 2 (28 Aralık, geçerli metin)
 
 Şakir ilk sürümü çok kötü buldu. Mektup, tarihçi ve devlet eleştirisi çıkarıldı; tek karşıtlık kaldı: dergidekiler dinledi, tablodakiler dinlemedi. Karşıtlığın kaynağı: Wikipedia, The Tortoise Trainer (davulla sıra hâlinde yürüme; tabloda yaprak yiyip adamı umursamama). Sondaki soru: SABIR / ÇARESİZLİK.

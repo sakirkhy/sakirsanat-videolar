@@ -18,5 +18,5 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - 2026-12-28 · Kesik Baştaki Yüz (Caravaggio, Davut ve Golyat) · Caravaggio neden kesik bir başa kendi yüzünü çizdi? [SANAT]
 - 2026-12-29 · Sütunun Faturası (Gustave Courbet, Vendôme Sütunu) · Bir ressama neden devrilen bir sütunun faturası kesildi? [SANAT]
 - (yedek, metni hazır, tarihi yok) · Teşekkür Notu Bırakan Hırsızlar (Çığlık, 1994) · Hırsızlar Çığlık'ı nasıl elli saniyede çaldı? [SANAT]
-- 2026-12-30 · Dinlemeyen Kaplumbağalar (Osman Hamdi Bey, Kaplumbağa Terbiyecisi; doğum günü) · Kaplumbağa Terbiyecisi'nin fikri nereden geldi, tablo bir şaka mı, bir eleştiri mi? [TR]
-- 2026-12-31 · Sıkılan Parmaklar (Artemisia Gentileschi, Judith) · Mahkeme neden suçlunun değil, bir ressamın parmaklarını sıktırdı? [SANAT]
+- (iptal, Şakir konuyu istemedi, 28 Aralık; Osman Hamdi bir daha önerilmesin) · Dinlemeyen Kaplumbağalar (Osman Hamdi Bey, Kaplumbağa Terbiyecisi; doğum günü) · Kaplumbağa Terbiyecisi'nin fikri nereden geldi, tablo bir şaka mı, bir eleştiri mi? [TR]
+- 2026-12-30 · Sıkılan Parmaklar (Artemisia Gentileschi, Judith) · Mahkeme neden suçlunun değil, bir ressamın parmaklarını sıktırdı? [SANAT]
