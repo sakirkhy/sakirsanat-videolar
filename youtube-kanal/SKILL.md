@@ -7,7 +7,7 @@ description: Şakir'in sanat tarihi shorts kanalını kendi YouTube verisiyle in
 
 Türkçe konuş, soru sormadan ilerle, sonunda **tek** düzeltme öner. Yirmi sorun sayma. Şakir'in verisini kendin çek; ondan dosya indirmesini isteme.
 
-**Kanal:** "Şakir Kahya" (ad değişmeyecek). Sanat tarihi ağırlıklı, araya gerçek hayat hikâyesi. 30-40 sn dikey short, Şakir'in kendi sesi, her gün 11:00. Türkiye konusu zorunlu değil. Osman Hamdi ve sahte Vermeer önerilmez.
+**Kanal:** "Şakir Kahya" (ad değişmeyecek). Haftada 5 sanat, 2 dünya tarihinden ilginç hikâye; güne denk gelen güçlü konu dengeyi bozabilir. 30-40 sn dikey short, Şakir'in kendi sesi, her gün 11:00. Türkiye konusu zorunlu değil. Osman Hamdi ve sahte Vermeer önerilmez.
 
 ## Kanalın iki ölçüsü
 

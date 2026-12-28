@@ -104,8 +104,14 @@ kendi tarihine ve herkesin bildiği büyük olaylara daha çok bağlanıyor. Kon
    mezarı, büyük keşifler ve icatlar, hayatta kalma hikâyeleri (Petrov, Juliane Koepcke, Violet Jessop çizgisi).
 3. **[SANAT] Dünya sanatı:** tek eser, tek soru (Van Gogh'un kulağı, Medusa'nın Salı çizgisi).
 
-Kural (Şakir, 26 Aralık 2026): ağırlık [SANAT] konularında. [TR] konusu zorunlu değildir, yalnızca hikâye iyiyse seçilir. [SANAT] dışında aynı tür üç gün üst üste
-gelmez. Her yeni satırın sonuna türünü yaz ([TR], [DÜNYA] ya da [SANAT]).
+**Haftalık denge (Şakir, 28 Aralık 2026):** Pazartesiden pazara yayınlanan 7 videonun **5'i [SANAT], 2'si [DÜNYA]** (dünya
+tarihinden ilginç gerçek hikâyeler). İki tarih videosu art arda gelmez, haftaya dağıtılır. Metni yazmadan önce `metinler/konular.md`'de
+o haftanın yayın tarihlerini say, eksik olan türden seç.
+**İstisna:** Yayın gününün tarihiyle bağdaşan (yıl dönümü, o gün olan olay) gerçekten güçlü bir konu bulunursa denge bozulabilir.
+Güçlü demek: tek insan, tek olay, sonu merak ediliyor ve görseli var; yalnızca tarihin tutması yetmez. Bozulduğunda PDF'te tek
+cümleyle nedenini yaz, sonraki günlerde dengeyi toparla.
+[TR] konusu zorunlu değildir; seçilirse içeriğine göre sanat ya da tarih payından sayılır.
+Her yeni satırın sonuna türünü yaz ([TR], [DÜNYA] ya da [SANAT]).
 
 Kaynak kuralı her türde aynıdır. Ek olarak:
 - **Rivayet ile belge ayrı tutulur:** Osmanlı ve eski tarihte rivayeti ("söylenir ki") belgelenmiş bilgiden ayır,
