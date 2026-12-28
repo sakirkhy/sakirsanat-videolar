@@ -3,6 +3,8 @@
 - Yayın: tarihsiz, kenarda bekliyor · Tür: [SANAT] · Yatay 16:9, yaklaşık 8-9 dk
 - Soru: Roma'da bir adam öldüren Caravaggio evine dönebildi mi?
 - Başlık: Kesik Başa Kendi Yüzünü Çizen Ressamın Kaçışı
+- İş bölümü (Şakir, 28 Aralık 2026): Şakir sesi keser, tek WAV verir; WAV yorumları da içerir ve asla kesilmez. Claude videonun tamamını yapar (16:9, sakirsanat). Şakir bitmiş videoya kendi kamera görüntüsünü Premiere'de kendisi yerleştirir.
+- Yorum yerleri ve kapanış sorusu: altına ilgili tabloyu sakin, yavaş hareketle koy; kart, künye ve hareketli grafik koyma, sahne geçişini yorumun tam başına ve sonuna oturt. Teslimde bu yerlerin başlangıç ve bitiş saniyelerini yaz. Altyazıyı videoya gömme, ayrı şeffaf .mov olarak ver.
 
 ## Açılış
 
