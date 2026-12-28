@@ -1,5 +1,15 @@
 # Dinlemeyen Kaplumbağalar: Osman Hamdi Bey
 
+## SÜRÜM 2 (28 Aralık, geçerli metin)
+
+Şakir ilk sürümü çok kötü buldu. Mektup, tarihçi ve devlet eleştirisi çıkarıldı; tek karşıtlık kaldı: dergidekiler dinledi, tablodakiler dinlemedi. Karşıtlığın kaynağı: Wikipedia, The Tortoise Trainer (davulla sıra hâlinde yürüme; tabloda yaprak yiyip adamı umursamama). Sondaki soru: SABIR / ÇARESİZLİK.
+
+Bu adam kaplumbağaları eğitmeye çalışıyor. Ama hiçbiri onu dinlemiyor. Bu tabloyu Osman Hamdi Bey yaptı. Fikrini de büyük ihtimalle bir dergiden aldı. Osman Hamdi gençken Bağdat'ta çalıştı. Babası ona bir Fransız dergisi gönderdi. Dergide bir kaplumbağa terbiyecisi vardı. Terbiyeci davul çaldı, kaplumbağalar da sıra olup yürüdü. Aradan 37 yıl geçti. Osman Hamdi müze müdürü oldu, sakalı ağardı. Sonra kendi kaplumbağa terbiyecisini yaptı. Ama bir şeyi değiştirdi. Dergideki kaplumbağalar terbiyeciyi dinliyordu. Osman Hamdi'nin kaplumbağaları ise dinlemedi. Onlar yerdeki yaprakları yedi. Osman Hamdi, o yaşlı terbiyeciye büyük ihtimalle kendi yüzünü verdi. Siz bu adamda ne görüyorsunuz: sabır mı, çaresizlik mi?
+
+---
+
+# Sürüm 1 (kullanılmıyor)
+
 - Yayın: 2026-12-30, 11:00 · Tür: [TR] (Türk sanatı) · Bağ: Osman Hamdi Bey 30 Aralık 1842'de doğdu (184. doğum günü, yayın günü)
 - Soru: Kaplumbağa Terbiyecisi'nin fikri nereden geldi, tablo bir şaka mı, bir eleştiri mi?
 - Müzik: masal · Hashtag: #tarih #sanat #osmanhamdibey
