@@ -20,3 +20,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - (yedek, metni hazır, tarihi yok) · Teşekkür Notu Bırakan Hırsızlar (Çığlık, 1994) · Hırsızlar Çığlık'ı nasıl elli saniyede çaldı? [SANAT]
 - (iptal, Şakir konuyu istemedi, 28 Aralık; Osman Hamdi bir daha önerilmesin) · Dinlemeyen Kaplumbağalar (Osman Hamdi Bey, Kaplumbağa Terbiyecisi; doğum günü) · Kaplumbağa Terbiyecisi'nin fikri nereden geldi, tablo bir şaka mı, bir eleştiri mi? [TR]
 - 2026-12-30 · Sıkılan Parmaklar (Artemisia Gentileschi, Judith) · Mahkeme neden suçlunun değil, bir ressamın parmaklarını sıktırdı? [SANAT]
+- (uzun video, metni hazır, tarihi yok) · Caravaggio'nun Kaçışı · Roma'da adam öldüren Caravaggio evine dönebildi mi? [SANAT]
