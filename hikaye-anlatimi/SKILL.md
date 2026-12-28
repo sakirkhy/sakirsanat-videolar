@@ -24,6 +24,26 @@ iki haftalık deneme. Yeni veri tersini gösterirse kuralı değiştir ve Şakir
 - En çok paylaşılan video (Van Gogh, 9 paylaşım) Instagram'da en çok izlenen oldu. Hiçbir videoya yorum gelmedi.
 - Instagram ve YouTube'da en iyi giden kalıplardan biri: tek insan, inanılması zor tek olay (Violet Jessop, Juliane Koepcke).
 
+### 28 Aralık 2026 YouTube verisi: durma ve tutma
+
+**Durma** = `engaged_views / views` (ilk kare + ilk cümle). **Tutma** = 10. saniyedeki izleyici / 3. saniyedeki (4-10. saniye).
+En çok izlenen iki videoda ikisi birlikte iyi (Violet %57 ve %65, Juliane %43 ve %70). Yalnız biri yetmedi: Medusa durma %62
+ama tutma %39, Kanuni durma %34 ama tutma %70. En sert düşüş bütün videolarda 5-8. saniyede. Bu yüzden:
+
+- **Kancadaki soru ilk 10 saniyede (ilk ~27 kelime) cevaplanmaz.** Medusa "O bir gemi" diye ikinci cümlede cevapladı ve
+  izleyicinin çoğunu orada kaybetti.
+- **5-8. saniyeye denk gelen cümle (yaklaşık 14-22. kelimeler) yeni, somut ve gerilimi artıran bir şey söyler.** Yer, yıl, unvan, özgeçmiş olmaz.
+- Sanat konusunda da belirsiz bir tehlike kur: ressamın başına bir şey geliyor, ne olacağı bilinmiyor.
+
+## Diğer becerilerle bağ
+
+- **Veri:** `youtube-kanal/` klasörü (bu depoda) kanalın ölçüleridir. Konu ve kanca seçmeden önce `metinler/performans.md`'deki
+  son analizi oku. Yeni veri buradaki kuralı çürütürse kuralı değiştir, Şakir'e söyle.
+- **Kontrol:** Metin bitince `python3 youtube-kanal/scripts/metin_kontrol.py metin.txt` çalıştır, uyarıları tek tek değerlendir.
+- **Konu fikri ve başlık:** `youtube-kanal/SKILL.md` 4. ve 5. bölüm.
+- **Video:** Görsel notlarını `sakirsanat` okur. Hareketle daha iyi anlatılan anı işaretle: `[3B: ...]` (nesne ya da mekân
+  canlandırması), `[HAREKETLİ: ...]` (harita, zaman çizelgesi, sayı), `[B-ROLL: ...]` (telif riski düşük gerçek çekim). Kalan notlar gerçek eser ya da belgedir.
+
 ## 1. Gündem taraması (her gün)
 
 Aramaları aynı turda, paralel gönder (WebSearch `standard`; sonuç zayıfsa `extended`). Son 7 günü hedefle,
@@ -47,14 +67,15 @@ bulunduğu gün. ("Bu hafta 200 yıl önce…" iyi bir kancadır.)
 
 **Hikâye havuzu (gündem zayıfsa):** tek bir eser + tek bir soru. Örnekler: Arnolfini'deki ayna, Nedimeler'de
 kimi resmediyoruz, Caravaggio'nun kesik başı, Artemisia'nın Judith'i, Bosch'un kapakları, Çığlık'ta çığlık atan
-kim, Kaplumbağa Terbiyecisi'nin adı, Mona Lisa'nın 1911'de çalınması, Van Gogh'un kulağı, Vermeer'in
-camera obscura'sı, Hagia Sophia mozaikleri, Osman Hamdi, Fikret Mualla, Abidin Dino, Hoca Ali Rıza.
+kim, Mona Lisa'nın 1911'de çalınması, Van Gogh'un kulağı, Vermeer'in
+camera obscura'sı, Hagia Sophia mozaikleri, Fikret Mualla, Abidin Dino, Hoca Ali Rıza.
 Sanatın dışına taşan gerçek hikâyeler de kanalın konusudur (önceki videolar: Violet Jessop / "Batmayan Kadın",
 Juliane Koepcke / "Gökten Düşen Kız", Stanislav Petrov / "Beş Füze", Kanuni'nin Zigetvar'da kalan kalbi / "Kalbi Orada Kaldı").
 
 ## 2. Konu seçimi
 
-Önce `metinler/konular.md`'yi oku (depo: `sakirkhy/sakirsanat-videolar`). Orada geçen konuyu tekrar yazma.
+Önce `metinler/konular.md`'yi oku (depo: `sakirkhy/sakirsanat-videolar`). Orada geçen konuyu tekrar yazma. "iptal" yazan konu
+ve kişi bir daha önerilmez (Osman Hamdi, sahte Vermeer).
 
 3 aday çıkar, her birine 1-5 puan ver ve en yükseği seç:
 - **Soru:** Konu tek bir soruya iniyor mu? ("Géricault neden kurtuluşu çizmedi?") Soru yoksa video yoktur.
@@ -76,7 +97,7 @@ kendi tarihine ve herkesin bildiği büyük olaylara daha çok bağlanıyor. Kon
 1. **[TR] Türkiye'nin hikâyesi (zorunlu değil):** Osmanlı ve Cumhuriyet tarihi, Atatürk, Kurtuluş Savaşı,
    Türk sanatı ve sanatçıları, Türkiye'deki eserler ve yerler. Örnekler: Atatürk'ün hayatından belgeli anlar (Samsun'a
    çıkış, Nutuk, Harf Devrimi'nde kara tahta başında, Dolmabahçe'deki son günleri), Çanakkale, Mimar Sinan,
-   Osman Hamdi, Hoca Ali Rıza, Şeker Ahmed Paşa, Levni, Matrakçı Nasuh, Topkapı ve Ayasofya, Osmanlı'dan gerçek
+   Hoca Ali Rıza, Şeker Ahmed Paşa, Levni, Matrakçı Nasuh, Topkapı ve Ayasofya, Osmanlı'dan gerçek
    hikâyeler, Fikret Mualla, Abidin Dino.
 2. **[DÜNYA] Dünyaya damga vuran olaylar ve insanlar:** herkesin adını bildiği ama bilinmeyen tarafı olan büyük
    olaylar: Titanic, Ay'a iniş, Berlin Duvarı, Çernobil, Pompeii, Hiroşima, Kristof Kolomb, Napolyon, Tutankamon'un
@@ -122,12 +143,12 @@ ayrıntı. Karanlık ekran, manzara, harita ya da kalabalık sahne olmaz. İkinc
 ilk 2 saniyede neyi merak eder? En güçlüsünü metne koy, diğer ikisini PDF'te yedek olarak ver.
 
 1. **Kanca (ilk cümle, 0-3 sn):** somut ve çarpıcı. İsim ve tarihle başlama. Kalıplar:
-   - Görüntüye işaret: "Şu lekeyi görüyor musunuz? O bir gemi."
+   - Görüntüye işaret: "Şu lekeyi görüyor musunuz?" (ne olduğunu hemen söyleme)
    - Kim + kayıp + beklenmedik eylem: "Bu ressam bütün sesleri kaybettikten sonra evinin duvarlarına
      kabuslarını çizdi."
    - Gündelik ayrıntı + ürkütücü gerçek: "Bu tabloya her sabah kahvaltı ederken baktı."
    - Yanlış bilinen: "Bu tablonun adını ressam koymadı."
-2. **Bağlam (3-9 sn):** kim, ne zaman, nerede. Yalnızca gereken kadar. İsim burada, çoğu zaman zirvesindeyken verilir.
+2. **İkinci merak (3-9 sn):** soruyu büyüten yeni ve somut bir bilgi. Kim olduğu tek cümleyle, gereken kadar; yıl, yer ve unvan yığılmaz, kancadaki soru cevaplanmaz.
 3. **Tırmanış (9-24 sn):** işler kötüleşti ya da tuhaflaştı. Her cümle bir öncekinden daha somut.
 4. **Dönüm (tek an):** 2-4 kelimelik cümle. "Tuvale değil." "Ama kurtuluşu çizmedi."
 5. **Ödül (24-34 sn):** kancadaki soru kapanır. Cevap tek bir somut ayrıntıdadır.
@@ -191,6 +212,8 @@ Yasak: "Hiç düşündünüz mü", "Peki ama neden?", "Gelin birlikte", "Bu vide
 
 Dil ve ritim için örnektir; eski uzunluk kuralıyla yazıldı, uzunluğunu örnek alma.
 
+> (Not: bu metnin ikinci cümlesi kancayı erken cevaplıyor; dilini örnek al, açılışını alma.)
+>
 > Şu ufuktaki minicik lekeyi görüyor musunuz? O bir gemi. Bu tablodaki herkes, o geminin kendilerini görmesi
 > için yalvarıyordu. 1816'da Fransız fırkateyni Medusa, Afrika açıklarında karaya oturdu. Vali ve subaylar
 > filikalara bindi. Geri kalan yaklaşık yüz elli kişi, tahtalardan çatılmış bir sala dolduruldu. Filikalar salı
