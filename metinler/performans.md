@@ -13,6 +13,7 @@ Günlük metin görevi günceller (Windsor.ai, yalnızca okuma). Geçilme = Inst
 | 2026-12-23 | Van Gogh'un Kulağı | 58 sn | tek yüz | 2110 | %45 | 17,7 sn | 9 | 0 | 1207 | 109 |
 | 2026-12-24 | Medusa'nın Salı | 43 sn | tek ayrıntı, halka | 1472 | %28 | 15,8 sn | 1 | 0 | 1315 | 108 |
 | 2026-12-25 | Bir Gecede 585 Yıl (alaturka saat) | 53 sn | (bakılmadı) | 1383 | %50 | 16,1 sn | 3 | 2 | (28 Ara: kota doldu) | 149 |
+| 2026-12-26 | Şimdilik (Ankara) | 41 sn | (bakılmadı) | 1405 | %42 | 13,3 sn | 1 | 0 | (29 Ara: kota doldu) | 135 |
 
 Deneme: 26 Aralık 2026 - 8 Ocak 2027 arası 30-40 sn'lik videolar, tek özneli ilk kare, sesli kapanış sorusu.
 
@@ -34,3 +35,5 @@ YouTube kanal adı "Şakir Kahya" olarak kalacak (Şakir'in kararı).
 Durma = engaged_views / views. Tutma = 10. sn / 3. sn izleyici.
 Violet 2.493 izlenme, durma %57, tutma %65 · Juliane 2.012, %43, %70 · Medusa 1.328, %62, %39 · Kanuni 1.302, %34, %70 · Mona Lisa 1.262, %43, %57 · Petrov 1.231, %34, %64 · Van Gogh 1.214, %51, %52 · 585 Yıl 939, %46, %55.
 En çok izlenen iki videoda iki ölçü birlikte iyi. En sert düşüş hepsinde 5-8. saniyede. Medusa kancadaki soruyu ikinci cümlede cevapladı ("O bir gemi") ve en çok izleyiciyi orada kaybetti: kancadaki soru ilk 10 saniyede cevaplanmasın. Örnek küçük, varsayım olarak denenir.
+
+29 Aralık 2026 kontrolü (sabah, 08:45 TSİ): 26 Aralık videosu tabloya girdi (IG ve TikTok). Windsor'un YouTube kotası yine dolu olduğu için YouTube (25 ve 26 Aralık) okunamadı, kanal-verisi.json güncellenmedi. 27 Aralık videosu (Darwin) 29 Aralık 11:01'de 48 saati doldurur: IG 1.467, %35 geçilme, 19,5 sn, 0 paylaşım; TikTok 105. 28 Aralık videosu (Caravaggio, 34 sn, ilk ~22 saat): IG 1.525 izlenme, %34 geçilme, 17,9 sn ort. izleme, **12 paylaşım** (kanalın rekoru; Van Gogh 9), 1 yorum; TikTok 142. Kısa ve tehlike kuran sanat videosu ilk günde en çok paylaşılan oldu; tek video, sonuç değil.
