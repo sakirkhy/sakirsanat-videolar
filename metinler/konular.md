@@ -22,3 +22,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - 2026-12-30 · Sıkılan Parmaklar (Artemisia Gentileschi, Judith) · Mahkeme neden suçlunun değil, bir ressamın parmaklarını sıktırdı? [SANAT]
 - (uzun video, metni hazır, tarihi yok) · Caravaggio'nun Kaçışı · Roma'da adam öldüren Caravaggio evine dönebildi mi? [SANAT]
 - 2026-12-31 · Bir Kitapçının Emri (Hiroo Onoda, Lubang, 1974) · Savaşın bittiğine inanmayan bir askeri ormandan kim çıkardı? [DÜNYA]
+- 2027-01-01 · Bir Gecede mi? (Jackson Pollock, Mural, 1943; Getty incelemesi) · Pollock bu altı metrelik tabloyu gerçekten tek bir gecede mi boyadı? [SANAT]
