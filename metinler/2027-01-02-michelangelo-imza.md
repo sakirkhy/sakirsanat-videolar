@@ -19,7 +19,7 @@ Bazı sanat tarihçilerine göre kuşak, en baştan bu yazı için yontuldu. [3B
 Siz hangisine inanırsınız: bir gecelik inada mı, baştan kurulmuş bir plana mı? [Pietà tam kare, kuşağa geri zoom]
 
 ## Yedek kancalar
-- Michelangelo yüzlerce çizim bıraktı ama adını yalnızca bir kez yazdı.
+- Michelangelo adını hayatı boyunca yalnızca bir eserine yazdı.
 - Bu heykeli gören ziyaretçiler onu başka birine mal etti.
 
 ## Başlık, açıklama, yorum
