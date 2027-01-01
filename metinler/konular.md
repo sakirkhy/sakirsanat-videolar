@@ -24,3 +24,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - 2026-12-31 · Bir Kitapçının Emri (Hiroo Onoda, Lubang, 1974) · Savaşın bittiğine inanmayan bir askeri ormandan kim çıkardı? [DÜNYA]
 - 2027-01-01 · Bir Gecede mi? (Jackson Pollock, Mural, 1943; Getty incelemesi) · Pollock bu altı metrelik tabloyu gerçekten tek bir gecede mi boyadı? [SANAT]
 - 2027-01-02 · Kuşaktaki İmza (Michelangelo, Pietà; Vasari'nin hikâyesi ve itiraz) · Michelangelo'nun imzaladığı tek eserdeki harfleri kim, ne zaman ve neden kazıdı? [SANAT]
+- 2027-01-03 · Attaki Kırbaç (Nietzsche, Torino, 3 Ocak 1889; at hikâyesinin en eski kaydı) · Nietzsche'nin aklını yitirdiği gün sarıldığı at gerçekten kırbaçlanıyor muydu? [DÜNYA]
