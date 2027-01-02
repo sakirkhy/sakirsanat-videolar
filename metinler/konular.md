@@ -35,3 +35,4 @@ Her satırın sonuna türünü yaz: [TR] Türkiye (zorunlu değil), [DÜNYA] bü
 - 2027-01-11 · Beş Yıl Daha (Hokusai, Kanagawa Açıklarında Büyük Dalga, yaklaşık 1831) · Dünyanın en ünlü dalgasını çizen adam, o gün kendini ne kadar iyi bir ressam sayıyordu? [SANAT]
 - 2027-01-12 · Kalem Bıza Benziyordu (Louis Braille, 1809-1852) · Üç yaşında bir bızla kör olan çocuk körlere nasıl yazı verdi ve kendi okulu bu yazıyı neden durdurdu? [DÜNYA]
 - 2027-01-13 · Kenardaki Küçük Adam (Michelangelo, Sistina Şapeli tavanı, 1508-1512) · Michelangelo Sistina tavanını gerçekten sırtüstü yatarak mı boyadı? (Efsane mi, gerçek mi?) [SANAT]
+- 2027-01-14 · Üç Omur Fazla (Ingres, Büyük Odalık, 1814; 2004 ölçümü; Ingres'in ölüm günü) · Bir eleştirmen Ingres'in odalığı için "üç omur fazla" dedi; haklı mıydı? [SANAT]
